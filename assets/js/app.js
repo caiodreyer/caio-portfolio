@@ -34,9 +34,18 @@
   /* ---------- Peças reutilizáveis ---------- */
   const tex = (k, alt = "") => `<picture><source media="(max-width:640px)" srcset="img/textures/${k}-m.jpg"><img src="img/textures/${k}.jpg" alt="${esc(alt)}" loading="lazy" decoding="async"></picture>`;
 
+  /* Ícone de linha (assets/js/icons.js) */
+  const ico = n => window.ICONS && ICONS[n] ? `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]}</svg>` : "";
+  /* Faixa com a paleta de cores do projeto (content/palettes.js) */
+  const pal = p => {
+    const cs = (window.PALETTES || {})[p.slug];
+    return cs ? `<span class="pal" aria-hidden="true">${cs.map(c => `<i style="--c:${esc(c)}"></i>`).join("")}</span>` : "";
+  };
+
   const card = p => `
     <a class="card" href="#${p.slug}" data-reveal>
       <div class="card-media"><img src="${esc(p.cover.src)}" alt="${esc(p.cover.alt)}" loading="lazy" decoding="async" width="1600" height="1200"></div>
+      ${pal(p)}
       <span class="card-disc">${esc(p.discipline)}</span>
       <div class="card-meta"><h3 class="card-title"><span>${esc(p.title)}</span></h3><span class="card-year">${esc(p.year)}</span></div>
       <p class="card-sum">${esc(p.summary)}</p>
@@ -51,6 +60,7 @@
     <a class="card card-feat" href="#${p.slug}" data-reveal>
       <div class="card-media"><img src="${esc(p.cover.src)}" alt="${esc(p.cover.alt)}" loading="lazy" decoding="async" width="1600" height="1200"></div>
       <div class="feat-body">
+        ${pal(p)}
         <span class="card-disc">${esc(p.discipline)}</span>
         <div class="card-meta"><h3 class="card-title"><span>${esc(p.title)}</span></h3><span class="card-year">${esc(p.year)}</span></div>
         <p class="feat-stat"><strong>${esc(p.highlight.value)}</strong> ${esc(p.highlight.label)}</p>
@@ -86,6 +96,9 @@
       <div class="intro-body" data-reveal>${S.intro.paragraphs.map(t => `<p>${esc(t)}</p>`).join("")}<a class="u" href="#sobre">${esc(U.moreAbout)} <span class="arrow" aria-hidden="true">→</span></a></div>
     </div></section>
 
+    ${skills()}
+    ${brands()}
+
     <section class="work" id="trabalhos" aria-labelledby="work-title"><div class="wrap">
       <div class="work-head">
         <h2 id="work-title">${esc(U.selectedWork)}<sup>${P.length}</sup></h2>
@@ -96,7 +109,7 @@
       <div class="work-groups" id="grid">${groups(filter)}</div>
     </div></section>
 
-    <div class="band" data-reveal>${tex("g3")}<p>${esc(S.divider)}</p></div>
+    ${method()}
 
     <section class="about" id="sobre"><div class="wrap">
       <div class="about-top">
@@ -114,13 +127,57 @@
         <div class="path-side"><h3>${esc(U.education)}</h3><ol class="rows">
           ${S.education.map(e => `<li><span class="yr">${esc(e.years)}</span><span class="what">${esc(e.course)}<small>${esc(e.place)}</small></span></li>`).join("")}
         </ol>
-          <div class="side-block"><h3>${esc(U.tools)}</h3><p>${esc(S.tools)}</p></div>
           <div class="side-block"><h3>${esc(U.languages)}</h3><p>${esc(S.languages)}</p></div>
         </div>
       </div>
+      ${tools()}
     </div></section>
 
     ${contact()}`;
+  }
+
+  /* Especialidades: ícone, nome e uma linha */
+  function skills() {
+    const k = S.skills; if (!k) return "";
+    return `
+    <section class="skills" aria-labelledby="skills-title"><div class="wrap">
+      <h2 class="sec-title" id="skills-title" data-reveal>${esc(k.title)}</h2>
+      <ul class="skill-list">${k.items.map(s => `<li class="skill" data-reveal><span class="skill-ico">${ico(s.icon)}</span><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p></li>`).join("")}</ul>
+    </div></section>`;
+  }
+
+  /* Faixa com os nomes das marcas, em movimento contínuo */
+  function brands() {
+    if (!S.brands) return "";
+    const names = [...new Set(P.map(p => p.title.split(":")[0].trim()))];
+    const row = names.map(n => `<span>${esc(n)}</span><i aria-hidden="true">✦</i>`).join("");
+    return `
+    <section class="brands" aria-label="${esc(S.brands)}">
+      <p class="brands-title">${esc(S.brands)}</p>
+      <div class="marquee"><div class="marquee-track">${row}</div><div class="marquee-track" aria-hidden="true">${row}</div></div>
+      <ul class="sr-only">${names.map(n => `<li>${esc(n)}</li>`).join("")}</ul>
+    </section>`;
+  }
+
+  /* Metodologia: etapas numeradas sobre uma linha */
+  function method() {
+    const m = S.method; if (!m) return "";
+    return `
+    <section class="method" id="metodologia" aria-labelledby="method-title"><div class="wrap">
+      <div class="method-head" data-reveal><h2 id="method-title">${esc(m.title)}</h2><p>${esc(m.lede)}</p></div>
+      <ol class="steps">${m.steps.map((s, i) => `<li class="step" style="--i:${i}" data-reveal><span class="step-dot">${ico(s.icon)}</span><span class="step-n">${String(i + 1).padStart(2, "0")}</span><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p></li>`).join("")}</ol>
+      ${m.close ? `<p class="method-close" data-reveal>${esc(m.close)}</p>` : ""}
+    </div></section>`;
+  }
+
+  /* Ferramentas, em grupos */
+  function tools() {
+    const t = S.tools; if (!t || !t.groups) return "";
+    return `
+    <div class="tools" data-reveal>
+      <h3 class="tools-title">${esc(t.title)}</h3>
+      <div class="tool-groups">${t.groups.map(g => `<div class="tool-group"><span class="eyebrow">${esc(g.name)}</span><ul class="tool-list">${g.items.map(n => `<li>${esc(n)}</li>`).join("")}</ul></div>`).join("")}</div>
+    </div>`;
   }
 
   function contact() {
@@ -308,7 +365,7 @@
   }
 
   /* ---------- Rotas ---------- */
-  const SECTIONS = ["trabalhos", "sobre", "contato"];
+  const SECTIONS = ["trabalhos", "metodologia", "sobre", "contato"];
   function route(keepScroll) {
     const h = decodeURIComponent(location.hash.slice(1));
     const p = P.find(x => x.slug === h);

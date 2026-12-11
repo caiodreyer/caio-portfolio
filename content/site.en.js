@@ -44,8 +44,43 @@ window.SITE_EN = {
     { years: "2021 — 2022", course: "Design & Marketing", place: "ESPM" }
   ],
 
-  tools: "Figma, Adobe Suite, Stitch, Zeroheight, Maze, Hotjar, Midjourney, ChatGPT, Claude, Python and FFmpeg",
   languages: "Portuguese (native), English (advanced)",
+
+  skills: {
+    title: "What I do",
+    items: [
+      { icon: "monitor-smartphone", name: "UX/UI", text: "Interfaces for websites and landing pages, from structure to prototype." },
+      { icon: "layout-template", name: "Landing pages", text: "Conversion-focused pages, from content architecture to final layout." },
+      { icon: "pen-tool", name: "Visual identity", text: "Brands and visual systems that stay consistent across every touchpoint." },
+      { icon: "megaphone", name: "Campaigns and social media", text: "Carousels, campaigns and social media pieces." },
+      { icon: "component", name: "Design systems", text: "Colors, typography and components organized to keep things consistent." },
+      { icon: "sparkles", name: "AI in the process", text: "Artificial intelligence as a daily support tool and to automate production steps." }
+    ]
+  },
+
+  brands: "Brands I've worked with",
+
+  method: {
+    title: "Process",
+    lede: "From briefing to delivery, the same steps in every project.",
+    steps: [
+      { icon: "message-square-text", name: "Briefing", text: "Understanding the client's goal, the audience and what the brand already has. It guides the whole way." },
+      { icon: "search", name: "Research", text: "Looking into references, competitors and the audience, based on the goals set in the briefing." },
+      { icon: "lightbulb", name: "Concept", text: "Defining the core idea and the content structure that will guide every visual decision." },
+      { icon: "pencil-ruler", name: "Creation", text: "Craft and references come into play to turn the concept into a layout, a brand or a piece." },
+      { icon: "scan-search", name: "Review", text: "With the project ready, I check that it does what was defined at the start: clarity, consistency and purpose." },
+      { icon: "rocket", name: "Delivery", text: "Final, organized files, ready to publish or move on to development." }
+    ],
+    close: "Design is creation, but it's also method."
+  },
+
+  tools: {
+    title: "Tools",
+    groups: [
+      { name: "Design and interface", items: ["Figma", "Adobe Photoshop", "Adobe Illustrator", "Canva"] },
+      { name: "Artificial intelligence", items: ["ChatGPT", "Claude", "Midjourney"] }
+    ]
+  },
 
   /* Résumé PDF (currently the Portuguese version) */
   cv: "docs/curriculo-caio-dreyer.pdf",
@@ -66,7 +101,7 @@ window.SITE_EN = {
     skip: "Skip to content",
     home: "Caio Dreyer, home",
     navLabel: "Main",
-    nav: { work: "Work", about: "About", contact: "Contact" },
+    nav: { work: "Work", about: "About", method: "Process", contact: "Contact" },
     langLabel: "Language",
     footer: "Digital and UX/UI design · Porto Alegre, Brazil",
     heroLabel: "Introduction",

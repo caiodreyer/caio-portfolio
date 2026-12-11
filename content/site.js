@@ -46,8 +46,48 @@ window.SITE = {
     { years: "2021 — 2022", course: "Design & Marketing", place: "ESPM" }
   ],
 
-  tools: "Figma, Pacote Adobe, Stitch, Zeroheight, Maze, Hotjar, Midjourney, ChatGPT, Claude, Python e FFmpeg",
   languages: "Português nativo, inglês avançado",
+
+  /* Especialidades (seção com ícones logo depois da apresentação).
+     icon: nome de um ícone em assets/js/icons.js */
+  skills: {
+    title: "Especialidades",
+    items: [
+      { icon: "monitor-smartphone", name: "UX/UI", text: "Interfaces para sites e landing pages, da estrutura ao protótipo." },
+      { icon: "layout-template", name: "Landing pages", text: "Páginas com foco em conversão, da arquitetura do conteúdo ao layout final." },
+      { icon: "pen-tool", name: "Identidade visual", text: "Marcas e sistemas visuais consistentes em todos os pontos de contato." },
+      { icon: "megaphone", name: "Campanhas e social media", text: "Carrosséis, campanhas e peças para redes sociais." },
+      { icon: "component", name: "Design systems", text: "Cores, tipografia e componentes organizados para manter a consistência." },
+      { icon: "sparkles", name: "IA no processo", text: "Inteligência artificial como apoio no dia a dia e automação de etapas da produção." }
+    ]
+  },
+
+  /* Faixa colorida com as marcas (os nomes vêm dos projetos, sem repetir) */
+  brands: "Marcas com que já trabalhei",
+
+  /* Metodologia: as etapas aparecem numeradas, na ordem abaixo */
+  method: {
+    title: "Metodologia",
+    lede: "Do briefing à entrega, as mesmas etapas em todo projeto.",
+    steps: [
+      { icon: "message-square-text", name: "Briefing", text: "Entender o objetivo do cliente, o público e o que a marca já tem. É o que orienta todo o caminho." },
+      { icon: "search", name: "Estudo", text: "Pesquisa de referências, concorrentes e público, a partir dos objetivos levantados no briefing." },
+      { icon: "lightbulb", name: "Conceito", text: "Definição da ideia central e da estrutura do conteúdo, que vão guiar cada decisão visual." },
+      { icon: "pencil-ruler", name: "Criação", text: "Técnica e repertório entram em ação para transformar o conceito em layout, marca ou peça." },
+      { icon: "scan-search", name: "Revisão", text: "Com o projeto pronto, confiro se ele cumpre o que foi definido no início: clareza, consistência e objetivo." },
+      { icon: "rocket", name: "Entrega", text: "Arquivos finalizados e organizados, prontos para publicar ou seguir para o desenvolvimento." }
+    ],
+    close: "Design é criação, mas também é método."
+  },
+
+  /* Ferramentas (seção própria). Para incluir uma, acrescente o nome no grupo certo. */
+  tools: {
+    title: "Ferramentas",
+    groups: [
+      { name: "Design e interface", items: ["Figma", "Adobe Photoshop", "Adobe Illustrator", "Canva"] },
+      { name: "Inteligência artificial", items: ["ChatGPT", "Claude", "Midjourney"] }
+    ]
+  },
 
   /* Currículo em PDF: troque o arquivo em docs/ mantendo o mesmo nome */
   cv: "docs/curriculo-caio-dreyer.pdf",
@@ -68,7 +108,7 @@ window.SITE = {
     skip: "Pular para o conteúdo",
     home: "Caio Dreyer, início",
     navLabel: "Principal",
-    nav: { work: "Trabalhos", about: "Sobre", contact: "Contato" },
+    nav: { work: "Trabalhos", about: "Sobre", method: "Metodologia", contact: "Contato" },
     langLabel: "Idioma",
     footer: "Design digital e UX/UI · Porto Alegre, Brasil",
     heroLabel: "Apresentação",

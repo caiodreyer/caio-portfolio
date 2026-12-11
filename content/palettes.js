@@ -1,0 +1,23 @@
+/*
+  PALETAS DOS PROJETOS
+  Cores tiradas das próprias peças de cada projeto (ou do design system,
+  nas landing pages). Aparecem como faixa de cores nos cards.
+*/
+window.PALETTES = {
+  "marcelo-marins": ["#050B2F", "#0097B2", "#DAEFF4", "#4B7166", "#F6F7F9"],
+  "fabio-pantaleao": ["#3B655B", "#EC5127", "#5A7971", "#F6F8F5", "#FFFFFF"],
+  "alexandra-galhardo": ["#382922", "#241B16", "#8C6A61", "#82746D", "#F7F7F5"],
+  "cristiano-cruz": ["#BBD9D1", "#82B8AB", "#0B0E11", "#4D5256", "#F6F7F9"],
+  "rosa-campanhas": ["#463C31", "#3E6967", "#7E948A", "#B0B6B0", "#D9CFBD"],
+  "grupo-brio-institucional": ["#072A49", "#645966", "#747F86", "#ADA1BA", "#CBCDC9"],
+  "atria": ["#094573", "#7E625A", "#8A969F", "#BFBEBB", "#FAFAFA"],
+  "rosa-casamento": ["#4B4F36", "#6B6D5A", "#BFB4AD"],
+  "aragao-law": ["#31342A", "#334E54", "#656159", "#717F85", "#AFB2AE"],
+  "hospital-piltcher": ["#352B22", "#646051", "#708B88", "#A7A894", "#DACCB9"],
+  "otavio-piltcher": ["#060504", "#4F493A", "#8D785B", "#B09D78", "#EEA73B"],
+  "gabi-castello-branco": ["#203951", "#9B4F23", "#C18665", "#D3BE9D", "#FEF9F3"],
+  "nucleo-ga": ["#171512", "#5D4C41", "#967F6B", "#9D9F97", "#BAC0BC"],
+  "riki-imunizadora": ["#613829", "#A20E0C", "#765B43", "#A9907D", "#CDBBAB"],
+  "sunset-verano": ["#34341E", "#6A734B", "#BD3F77", "#D2864A", "#F8E9BD"],
+  "psel-code": ["#423D39", "#825C53", "#AE8672", "#7B9EB4", "#D9CDB6"]
+};
