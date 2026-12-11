@@ -80,12 +80,22 @@ window.SITE = {
     close: "Design é criação, mas também é método."
   },
 
-  /* Ferramentas (seção própria). Para incluir uma, acrescente o nome no grupo certo. */
+  /* Ferramentas (seção própria). Para incluir uma: { name: "Nome", icon: "nome-do-ícone" } no grupo certo (ícones em assets/js/icons.js). */
   tools: {
     title: "Ferramentas",
     groups: [
-      { name: "Design e interface", items: ["Figma", "Adobe Photoshop", "Adobe Illustrator", "Canva"] },
-      { name: "Inteligência artificial", items: ["ChatGPT", "Claude", "Midjourney"] }
+      { name: "Design e interface", items: [
+        { name: "Figma", icon: "frame" },
+        { name: "Adobe Photoshop", icon: "image" },
+        { name: "Adobe Illustrator", icon: "pen-tool" },
+        { name: "Adobe Premiere Pro", icon: "clapperboard" },
+        { name: "Canva", icon: "palette" }
+      ] },
+      { name: "Inteligência artificial", items: [
+        { name: "ChatGPT", icon: "message-circle" },
+        { name: "Claude", icon: "sparkle" },
+        { name: "Midjourney", icon: "wand-sparkles" }
+      ] }
     ]
   },
 

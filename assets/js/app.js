@@ -176,7 +176,7 @@
     return `
     <div class="tools" data-reveal>
       <h3 class="tools-title">${esc(t.title)}</h3>
-      <div class="tool-groups">${t.groups.map(g => `<div class="tool-group"><span class="eyebrow">${esc(g.name)}</span><ul class="tool-list">${g.items.map(n => `<li>${esc(n)}</li>`).join("")}</ul></div>`).join("")}</div>
+      <div class="tool-groups">${t.groups.map(g => `<div class="tool-group"><span class="eyebrow">${esc(g.name)}</span><ul class="tool-list">${g.items.map(n => { const t = typeof n === "string" ? { name: n } : n; return `<li class="tool"><span class="tool-ico">${ico(t.icon)}</span><span>${esc(t.name)}</span></li>`; }).join("")}</ul></div>`).join("")}</div>
     </div>`;
   }
 

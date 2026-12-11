@@ -77,8 +77,18 @@ window.SITE_EN = {
   tools: {
     title: "Tools",
     groups: [
-      { name: "Design and interface", items: ["Figma", "Adobe Photoshop", "Adobe Illustrator", "Canva"] },
-      { name: "Artificial intelligence", items: ["ChatGPT", "Claude", "Midjourney"] }
+      { name: "Design and interface", items: [
+        { name: "Figma", icon: "frame" },
+        { name: "Adobe Photoshop", icon: "image" },
+        { name: "Adobe Illustrator", icon: "pen-tool" },
+        { name: "Adobe Premiere Pro", icon: "clapperboard" },
+        { name: "Canva", icon: "palette" }
+      ] },
+      { name: "Artificial intelligence", items: [
+        { name: "ChatGPT", icon: "message-circle" },
+        { name: "Claude", icon: "sparkle" },
+        { name: "Midjourney", icon: "wand-sparkles" }
+      ] }
     ]
   },
 
