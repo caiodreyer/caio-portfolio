@@ -92,6 +92,7 @@ window.SITE = {
         { name: "Adobe Photoshop", icon: "image" },
         { name: "Adobe Illustrator", icon: "pen-tool" },
         { name: "Adobe Premiere Pro", icon: "clapperboard" },
+        { name: "CapCut", icon: "scissors" },
         { name: "Canva", icon: "palette" }
       ] },
       { name: "Inteligência artificial", items: [
