@@ -88,17 +88,21 @@ window.SITE = {
     title: "Ferramentas",
     groups: [
       { name: "Design e interface", items: [
-        { name: "Figma", icon: "frame" },
-        { name: "Adobe Photoshop", icon: "image" },
-        { name: "Adobe Illustrator", icon: "pen-tool" },
-        { name: "Adobe Premiere Pro", icon: "clapperboard" },
-        { name: "CapCut", icon: "scissors" },
-        { name: "Canva", icon: "palette" }
+        { name: "Figma", icon: "frame", logo: "img/tools/figma.png" },
+        { name: "Adobe Photoshop", icon: "image", logo: "img/tools/photoshop.png" },
+        { name: "Adobe Illustrator", icon: "pen-tool", logo: "img/tools/illustrator.png" },
+        { name: "Adobe Premiere Pro", icon: "clapperboard", logo: "img/tools/premiere.png" },
+        { name: "CapCut", icon: "scissors", logo: "img/tools/capcut.png" },
+        { name: "Canva", icon: "palette", logo: "img/tools/canva.png" }
       ] },
       { name: "Inteligência artificial", items: [
-        { name: "ChatGPT", icon: "message-circle" },
-        { name: "Claude", icon: "sparkle" },
-        { name: "Midjourney", icon: "wand-sparkles" }
+        { name: "ChatGPT", icon: "message-circle", logo: "img/tools/chatgpt.png" },
+        { name: "Claude", icon: "sparkle", logo: "img/tools/claude.png" },
+        { name: "Gemini", icon: "sparkles", logo: "img/tools/gemini.png" }
+      ] },
+      { name: "Automação", items: [
+        { name: "Python", icon: "component", logo: "img/tools/python.png" },
+        { name: "FFmpeg", icon: "clapperboard", logo: "img/tools/ffmpeg.png" }
       ] }
     ]
   },

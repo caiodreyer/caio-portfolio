@@ -1,3 +1,2 @@
-Coloque aqui os logos oficiais dos aplicativos (SVG ou PNG quadrado),
-baixados das páginas de marca de cada empresa. Depois ligue cada arquivo
-à ferramenta em content/site.js e content/site.en.js com o campo logo.
+Logos dos aplicativos mostrados na seção Ferramentas (PNG quadrado, 192 px).
+Para trocar um logo, substitua o arquivo mantendo o mesmo nome.
