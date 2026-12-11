@@ -80,7 +80,10 @@ window.SITE = {
     close: "Design é criação, mas também é método."
   },
 
-  /* Ferramentas (seção própria). Para incluir uma: { name: "Nome", icon: "nome-do-ícone" } no grupo certo (ícones em assets/js/icons.js). */
+  /* Ferramentas (seção própria). Para incluir uma: { name: "Nome", icon: "nome-do-ícone" } no grupo certo (ícones em assets/js/icons.js).
+     Para mostrar o logo oficial de um app no lugar do ícone: coloque o arquivo em img/tools/
+     (ex.: img/tools/figma.svg) e acrescente logo: "img/tools/figma.svg" naquela ferramenta,
+     aqui e em content/site.en.js. */
   tools: {
     title: "Ferramentas",
     groups: [
