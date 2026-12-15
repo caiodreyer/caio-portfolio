@@ -19,5 +19,6 @@ window.PALETTES = {
   "nucleo-ga": ["#171512", "#5D4C41", "#967F6B", "#9D9F97", "#BAC0BC"],
   "riki-imunizadora": ["#613829", "#A20E0C", "#765B43", "#A9907D", "#CDBBAB"],
   "sunset-verano": ["#34341E", "#6A734B", "#BD3F77", "#D2864A", "#F8E9BD"],
-  "psel-code": ["#423D39", "#825C53", "#AE8672", "#7B9EB4", "#D9CDB6"]
+  "psel-code": ["#423D39", "#825C53", "#AE8672", "#7B9EB4", "#D9CDB6"],
+  "du99": ["#4CAA5C", "#E48112", "#7E8D92", "#E2D384", "#EBE3C7"]
 };

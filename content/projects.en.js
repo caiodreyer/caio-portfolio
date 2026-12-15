@@ -2328,5 +2328,236 @@ window.PROJECTS_EN = [
         ]
       }
     ]
+  },
+  {
+    "slug": "du99",
+    "discipline": "Campaign · Art direction",
+    "title": "DU99",
+    "summary": "An illustrated campaign and a product collection for an organization that brings community architecture to people who have no access to it.",
+    "cover": {
+      "src": "img/covers/du99.jpg",
+      "alt": "Geometric campaign illustration: children playing with a kite and a ball in front of a green house, with an orange sun and pink trees"
+    },
+    "hero": {
+      "src": "img/du99/ilustracao.jpg",
+      "ratio": "1528/1080",
+      "alt": "Main campaign illustration: children, a kite, a vegetable garden and the association's building in geometric shapes and bright colors"
+    },
+    "lede": "Simple shapes and bright colors to show that renovating a space also rebuilds the world of the people who live in it.",
+    "intro": [
+      "DU99 is a social impact organization founded in Porto Alegre, Brazil, by architect Aline Fuhrmeister. It starts from one figure: only 1% of the population has access to an architecture project. To bring architecture to the other 99%, DU99 organizes volunteer work days that renovate spaces for institutions and communities free of charge.",
+      "In the first semester of 2021, DU99 was a client of Co.De, ESPM's student communication and design agency. The project brought together a social media campaign and a branded product collection. I was working in art direction at the agency."
+    ],
+    "details": [
+      [
+        "Period",
+        "First semester of 2021"
+      ],
+      [
+        "Client",
+        "DU99"
+      ],
+      [
+        "Agency",
+        "Co.De · ESPM"
+      ],
+      [
+        "Role",
+        "Art direction"
+      ],
+      [
+        "Deliverables",
+        "Illustration, pattern, posts, product collection"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "h": "The concept",
+        "p": [
+          "The campaign started from the idea that community architecture goes beyond renovation. Each work day also deconstructs and rebuilds the people who take part, in a collaborative process that adds to the life of the whole community.",
+          "That led to the tagline Rebuilding the world (Reconstruindo o mundo) and the hashtag #weDu, a play on DU99's name and the English verb do."
+        ]
+      },
+      {
+        "type": "text",
+        "h": "The first action",
+        "p": [
+          "The campaign promoted the first work day of 2021, at Associação Madre Teresa de Jesus, known as Casinha, which serves children in Morro Santana, Porto Alegre. The goal was to renovate its building to better welcome the children and volunteers."
+        ]
+      },
+      {
+        "type": "text",
+        "h": "An illustration made of pieces",
+        "p": [
+          "The main illustration shows Casinha surrounded by children, a kite, a vegetable garden and mountains, all built from simple geometric shapes, like building blocks. The palette mixes the orange of the sun, the greens of the house and garden, and shades of pink and blue.",
+          "Each element became an icon of its own, and the icons were combined into a pattern used across the applications."
+        ]
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/detalhes.jpg",
+            "ratio": "16/9",
+            "alt": "Five campaign icons: the DU99 sun, Casinha, the kite, a child and the vegetable garden"
+          },
+          {
+            "src": "img/du99/padrao.jpg",
+            "ratio": "16/9",
+            "alt": "Colorful pattern made by repeating the campaign icons"
+          }
+        ],
+        "cap": "The illustration's elements and the pattern built from them."
+      },
+      {
+        "type": "text",
+        "h": "On social media",
+        "p": [
+          "For Instagram, the campaign planned three posts: a carousel introducing Casinha and the work day, a conceptual post with the We DU tagline, and a video to encourage donations and volunteering."
+        ]
+      },
+      {
+        "type": "image",
+        "src": "img/du99/post-1.jpg",
+        "ratio": "1920/482",
+        "alt": "Panoramic carousel: Casinha's facade, text about the association and the DU99 logo with the tagline Rebuilding the world",
+        "cap": "Carousel introducing Casinha and the work day."
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/post-2.jpg",
+            "ratio": "1/1",
+            "alt": "Conceptual post with the letters WE DU in yellow blocks, a pink tree and the tagline Rebuilding the world"
+          },
+          {
+            "src": "img/du99/post-2-instagram.jpg",
+            "ratio": "580/780",
+            "alt": "The conceptual post shown on a phone, in DU99's Instagram feed"
+          }
+        ],
+        "cap": "Conceptual post with the We DU tagline, and how it looks in the feed."
+      },
+      {
+        "type": "text",
+        "h": "Applications",
+        "p": [
+          "The illustration and pattern were applied to a notebook, a button, a flag, a poster and a frame, pieces that take the campaign beyond the screen."
+        ]
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/caderno.jpg",
+            "ratio": "16/9",
+            "alt": "Notebook with a cover in the campaign's colorful pattern"
+          },
+          {
+            "src": "img/du99/botton.jpg",
+            "ratio": "16/9",
+            "alt": "Button with the campaign illustration"
+          }
+        ],
+        "cap": "Notebook and button."
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/bandeira.jpg",
+            "ratio": "16/9",
+            "alt": "Flag with the We DU tagline waving on a pole"
+          },
+          {
+            "src": "img/du99/poster.jpg",
+            "ratio": "16/9",
+            "alt": "Poster with the illustration and the DU99 logo leaning against a wall"
+          }
+        ],
+        "cap": "Flag and poster."
+      },
+      {
+        "type": "text",
+        "h": "Pocket DU99 collection",
+        "p": [
+          "Alongside the campaign, the project proposed a pocket collection of products for DU99, built around three words: customizable, utilitarian and modular. The pieces use the brand's yellow and gray and geometric patterns that recall bricks and rooftops.",
+          "The collection includes a raglan-sleeve oversized tee and hoodie, a modular apron, a utility belt, a vest with assorted pockets and a reversible bucket hat, plus a notebook and cups."
+        ]
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/camisetao.jpg",
+            "ratio": "16/9",
+            "alt": "Gray oversized tees with raglan sleeves in the yellow pattern, front and back"
+          },
+          {
+            "src": "img/du99/moletom.jpg",
+            "ratio": "16/9",
+            "alt": "Gray hoodies with raglan sleeves in the yellow pattern, front and back"
+          }
+        ],
+        "cap": "Oversized tee and hoodie with raglan sleeves."
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/avental.jpg",
+            "ratio": "16/9",
+            "alt": "Three versions of the modular apron in yellow and gray"
+          },
+          {
+            "src": "img/du99/colete.jpg",
+            "ratio": "16/9",
+            "alt": "Gray and yellow vest with assorted pockets, front and back"
+          }
+        ],
+        "cap": "Modular apron and vest with pockets."
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/cinto.jpg",
+            "ratio": "16/9",
+            "alt": "Utility belt with a yellow pocket and the DU99 logo"
+          },
+          {
+            "src": "img/du99/bucket-hat.jpg",
+            "ratio": "16/9",
+            "alt": "Two reversible bucket hats with yellow and gray patterns"
+          }
+        ],
+        "cap": "Utility belt and reversible bucket hat."
+      },
+      {
+        "type": "image",
+        "src": "img/du99/padroes-moda.jpg",
+        "ratio": "16/9",
+        "alt": "Four geometric patterns in yellow and gray used in the collection",
+        "cap": "The collection's patterns."
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/caderno-moda.jpg",
+            "ratio": "16/9",
+            "alt": "Gray notebook with a geometric pattern and a yellow elastic band"
+          },
+          {
+            "src": "img/du99/copos.jpg",
+            "ratio": "16/9",
+            "alt": "Two cups with yellow lids and straws in the collection's pattern"
+          }
+        ],
+        "cap": "The collection's notebook and cups."
+      }
+    ]
   }
 ];

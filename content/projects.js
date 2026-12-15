@@ -2351,5 +2351,239 @@ window.PROJECTS = [
         ]
       }
     ]
+  },
+  {
+    "slug": "du99",
+    "type": "grafico",
+    "discipline": "Campanha · Direção de arte",
+    "title": "DU99",
+    "year": "2021",
+    "brio": false,
+    "summary": "Campanha ilustrada e coleção de produtos para uma entidade que leva arquitetura solidária a quem não tem acesso a ela.",
+    "cover": {
+      "src": "img/covers/du99.jpg",
+      "alt": "Ilustração geométrica da campanha: crianças brincando com pipa e bola em frente a uma casa verde, com sol laranja e árvores rosa"
+    },
+    "hero": {
+      "src": "img/du99/ilustracao.jpg",
+      "ratio": "1528/1080",
+      "alt": "Ilustração principal da campanha: crianças, pipa, horta e a sede da associação em formas geométricas e cores vivas"
+    },
+    "lede": "Formas simples e cores vivas para contar que reformar um espaço também é reconstruir o mundo de quem vive nele.",
+    "intro": [
+      "A DU99 é uma entidade de impacto social criada em Porto Alegre pela arquiteta Aline Fuhrmeister. Ela parte de um dado: só 1% da população tem acesso a um projeto de arquitetura. Para levar arquitetura aos outros 99%, a DU99 organiza mutirões solidários que reformam gratuitamente espaços de instituições e comunidades.",
+      "No primeiro semestre de 2021, a DU99 foi cliente da Co.De, a agência de Comunicação e Design da ESPM, formada por estudantes. O projeto reuniu uma campanha para as redes sociais e uma coleção de produtos com a marca. Eu atuava na direção de arte da agência."
+    ],
+    "details": [
+      [
+        "Período",
+        "1º semestre de 2021"
+      ],
+      [
+        "Cliente",
+        "DU99"
+      ],
+      [
+        "Agência",
+        "Co.De · ESPM"
+      ],
+      [
+        "Papel",
+        "Direção de arte"
+      ],
+      [
+        "Entregas",
+        "Ilustração, padronagem, posts, coleção de produtos"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "h": "O conceito",
+        "p": [
+          "A campanha partiu da ideia de que a arquitetura solidária não se limita a reformas. Cada mutirão desconstrói e reconstrói também quem participa dele, em um processo de colaboração que soma à vida de toda a comunidade.",
+          "Daí vieram a assinatura Reconstruindo o mundo e a hashtag #weDu, que brinca com o nome da DU99 e com o verbo fazer em inglês."
+        ]
+      },
+      {
+        "type": "text",
+        "h": "A primeira ação",
+        "p": [
+          "A campanha divulgou o primeiro mutirão de 2021, na Associação Madre Teresa de Jesus, a Casinha, que atende crianças no Morro Santana, em Porto Alegre. O objetivo era reformar a sede para receber melhor as crianças e os voluntários."
+        ]
+      },
+      {
+        "type": "text",
+        "h": "Uma ilustração feita de peças",
+        "p": [
+          "A ilustração principal mostra a Casinha cercada de crianças, pipa, horta e montanhas, tudo construído com formas geométricas simples, como peças de montar. A paleta mistura o laranja do sol, os verdes da casa e da horta e tons de rosa e azul.",
+          "Cada elemento virou um ícone próprio, e os ícones se combinaram em uma padronagem que aparece nas aplicações."
+        ]
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/detalhes.jpg",
+            "ratio": "16/9",
+            "alt": "Cinco ícones da campanha: o sol da DU99, a Casinha, a pipa, uma criança e a horta"
+          },
+          {
+            "src": "img/du99/padrao.jpg",
+            "ratio": "16/9",
+            "alt": "Padronagem colorida formada pela repetição dos ícones da campanha"
+          }
+        ],
+        "cap": "Os elementos da ilustração e a padronagem criada com eles."
+      },
+      {
+        "type": "text",
+        "h": "Nas redes",
+        "p": [
+          "Para o Instagram, a campanha previa três posts: um carrossel apresentando a Casinha e o mutirão, um post conceitual com a assinatura We DU e um vídeo para motivar doações e voluntários."
+        ]
+      },
+      {
+        "type": "image",
+        "src": "img/du99/post-1.jpg",
+        "ratio": "1920/482",
+        "alt": "Carrossel em formato panorâmico: a fachada da Casinha, textos sobre a associação e a marca DU99 com a assinatura Reconstruindo o mundo",
+        "cap": "Carrossel de apresentação da Casinha e do mutirão."
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/post-2.jpg",
+            "ratio": "1/1",
+            "alt": "Post conceitual com as letras WE DU em blocos amarelos, uma árvore rosa e a frase Reconstruindo o mundo"
+          },
+          {
+            "src": "img/du99/post-2-instagram.jpg",
+            "ratio": "580/780",
+            "alt": "O post conceitual aplicado em um celular, no feed do Instagram da DU99"
+          }
+        ],
+        "cap": "Post conceitual com a assinatura We DU e sua aplicação no feed."
+      },
+      {
+        "type": "text",
+        "h": "Aplicações",
+        "p": [
+          "A ilustração e a padronagem chegaram a caderno, botton, bandeira, pôster e quadro, peças que ajudam a levar a campanha para fora das telas."
+        ]
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/caderno.jpg",
+            "ratio": "16/9",
+            "alt": "Caderno com capa na padronagem colorida da campanha"
+          },
+          {
+            "src": "img/du99/botton.jpg",
+            "ratio": "16/9",
+            "alt": "Botton com a ilustração da campanha"
+          }
+        ],
+        "cap": "Caderno e botton."
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/bandeira.jpg",
+            "ratio": "16/9",
+            "alt": "Bandeira com a assinatura We DU tremulando em um mastro"
+          },
+          {
+            "src": "img/du99/poster.jpg",
+            "ratio": "16/9",
+            "alt": "Pôster com a ilustração e a marca DU99 apoiado na parede"
+          }
+        ],
+        "cap": "Bandeira e pôster."
+      },
+      {
+        "type": "text",
+        "h": "Coleção Pocket DU99",
+        "p": [
+          "Junto com a campanha, o projeto propôs uma coleção pocket de produtos para a DU99, pensada a partir de três palavras: personalizável, utilitário e modular. As peças usam o amarelo e o cinza da marca e padronagens geométricas que lembram tijolos e telhados.",
+          "A coleção reúne camisetão e moletom com manga raglan, avental modular, cinto utilitário, colete com bolsos variados e bucket hat dupla-face, além de caderno e copos."
+        ]
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/camisetao.jpg",
+            "ratio": "16/9",
+            "alt": "Camisetões cinza com mangas raglan na padronagem amarela, frente e costas"
+          },
+          {
+            "src": "img/du99/moletom.jpg",
+            "ratio": "16/9",
+            "alt": "Moletons cinza com mangas raglan na padronagem amarela, frente e costas"
+          }
+        ],
+        "cap": "Camisetão e moletom com manga raglan."
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/avental.jpg",
+            "ratio": "16/9",
+            "alt": "Três versões do avental modular em amarelo e cinza"
+          },
+          {
+            "src": "img/du99/colete.jpg",
+            "ratio": "16/9",
+            "alt": "Colete cinza e amarelo com bolsos variados, frente e costas"
+          }
+        ],
+        "cap": "Avental modular e colete com bolsos."
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/cinto.jpg",
+            "ratio": "16/9",
+            "alt": "Cinto utilitário com bolso amarelo e a marca DU99"
+          },
+          {
+            "src": "img/du99/bucket-hat.jpg",
+            "ratio": "16/9",
+            "alt": "Dois bucket hats dupla-face com padronagens amarelas e cinza"
+          }
+        ],
+        "cap": "Cinto utilitário e bucket hat dupla-face."
+      },
+      {
+        "type": "image",
+        "src": "img/du99/padroes-moda.jpg",
+        "ratio": "16/9",
+        "alt": "Quatro padronagens geométricas em amarelo e cinza usadas na coleção",
+        "cap": "Padronagens da coleção."
+      },
+      {
+        "type": "pair",
+        "items": [
+          {
+            "src": "img/du99/caderno-moda.jpg",
+            "ratio": "16/9",
+            "alt": "Caderno cinza com padronagem geométrica e elástico amarelo"
+          },
+          {
+            "src": "img/du99/copos.jpg",
+            "ratio": "16/9",
+            "alt": "Dois copos com tampa e canudo amarelos na padronagem da coleção"
+          }
+        ],
+        "cap": "Caderno e copos da coleção."
+      }
+    ]
   }
 ];
