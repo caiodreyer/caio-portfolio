@@ -2559,5 +2559,148 @@ window.PROJECTS_EN = [
         "cap": "The collection's notebook and cups."
       }
     ]
+  },
+  {
+    "slug": "holanda",
+    "discipline": "Campaign · Packaging · Art direction",
+    "title": "Holanda",
+    "summary": "An international project for Kibon's ice cream brand in Mexico: new flavors, packaging and a launch campaign.",
+    "cover": {
+      "src": "img/covers/holanda.jpg",
+      "alt": "Two tubs of Match! ice cream, mango with chili, with illustrated stickers of a mango and a chili pepper on a yellow background"
+    },
+    "hero": {
+      "src": "img/holanda/abertura.jpg",
+      "ratio": "1400/780",
+      "alt": "Holanda logo in a red circle surrounded by cones and scoops of ice cream on a yellow background"
+    },
+    "lede": "Studying Mexican culture to create a new ice cream flavor from scratch, and the campaign that introduces it.",
+    "intro": [
+      "Holanda is Kibon's ice cream brand in Mexico. In 2021, the International Project proposed by Co.De, ESPM Porto Alegre's communication and design agency, and Agência Origem, from ESPM Rio, partnered with the brand. Students researched Mexican culture, habits and consumer behavior to propose new flavors and a launch campaign.",
+      "Two groups took part, each with its own proposal. I was on the art direction team of the Match! group, which proposed a partnership between Holanda and Tinder."
+    ],
+    "details": [
+      [
+        "Year",
+        "2021"
+      ],
+      [
+        "Client",
+        "Holanda · Kibon Mexico"
+      ],
+      [
+        "Agencies",
+        "Co.De (ESPM Porto Alegre) and Agência Origem (ESPM Rio)"
+      ],
+      [
+        "Role",
+        "Art direction, Match! group"
+      ],
+      [
+        "Deliverables",
+        "Flavor, packaging, launch film"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "image",
+        "src": "img/holanda/projeto-briefing-grupo-1.jpg",
+        "ratio": "1400/2043",
+        "alt": "Project presentation: the International Project's context, Holanda's brief and the Lucha Libre group's concept",
+        "cap": "The project, the brief and the Lucha Libre group's concept."
+      },
+      {
+        "type": "video",
+        "src": "img/holanda/filme-lucha-libre.mp4",
+        "poster": "img/holanda/filme-lucha-libre-poster.jpg",
+        "ratio": "16/9",
+        "cap": "The Lucha Libre group's film."
+      },
+      {
+        "type": "image",
+        "src": "img/holanda/grupo-1-embalagens-grupo-2.jpg",
+        "ratio": "1400/2467",
+        "alt": "Limited-edition tubs from the Lucha Libre group, with wrestling masks, and the Match! group's concept",
+        "cap": "Packaging from the Lucha Libre group and the Match! group's concept."
+      },
+      {
+        "type": "video",
+        "src": "img/holanda/filme-match.mp4",
+        "poster": "img/holanda/filme-match-poster.jpg",
+        "ratio": "636/360",
+        "cap": "The Match! group's film, which I worked on."
+      },
+      {
+        "type": "image",
+        "src": "img/holanda/grupo-2-embalagens.jpg",
+        "ratio": "1400/1330",
+        "alt": "Match! ice cream tubs, mango with chili, with illustrated stickers of a chili pepper and a mango",
+        "cap": "Packaging for the mango and chili flavor, by the Match! group."
+      },
+      {
+        "type": "list",
+        "h": "Credits · Match! group",
+        "items": [
+          [
+            "Project management",
+            "Jean Borges"
+          ],
+          [
+            "Art direction",
+            "Isabella Bottega, Jean Borges, Pedro Peixoto, Pedro Lima, Caio Dreyer, Vitória Simon and João Vitor"
+          ],
+          [
+            "Copywriting",
+            "Vanessa"
+          ],
+          [
+            "Video production",
+            "Pedro Macedo"
+          ],
+          [
+            "Planning",
+            "Alice Groh"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "h": "Credits · Lucha Libre group",
+        "items": [
+          [
+            "Project management",
+            "Marina Gadea"
+          ],
+          [
+            "Research",
+            "Amanda Chagas, Anita Hoppe, Bárbara Apollo, Carolina Cramer and Marina Gadea"
+          ],
+          [
+            "Art direction",
+            "Caroline Amaral, Lauren Pacheco and Ricardo Chies"
+          ],
+          [
+            "Costumes",
+            "Caroline Amaral"
+          ],
+          [
+            "Narration",
+            "Carolina Cramer"
+          ],
+          [
+            "Illustration",
+            "Lauren Pacheco"
+          ],
+          [
+            "Copywriting",
+            "Dimmy Medeiros"
+          ],
+          [
+            "Video production",
+            "Bernardo Appel"
+          ]
+        ]
+      }
+    ]
   }
 ];

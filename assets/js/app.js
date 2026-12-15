@@ -235,6 +235,7 @@
       case "text": return `<div class="b-text" data-reveal><h2>${esc(b.h)}</h2><div class="body">${b.p.map(t => `<p>${esc(t)}</p>`).join("")}</div></div>`;
       case "list": return `<div class="b-text" data-reveal><h2>${esc(b.h)}</h2><div class="body"><ul class="pairs">${b.items.map(([k, v]) => `<li><b>${esc(k)}</b><span>${esc(v)}</span></li>`).join("")}</ul></div></div>`;
       case "image": return `<figure class="media" data-reveal>${img(b)}${cap(b.cap)}</figure>`;
+      case "video": return `<figure class="media" data-reveal><video class="vid" controls playsinline preload="none"${b.poster ? ` poster="${esc(b.poster)}"` : ""} style="aspect-ratio:${esc(b.ratio || "16/9")}"><source src="${esc(b.src)}" type="video/mp4"></video>${cap(b.cap)}</figure>`;
       case "pair": return `<figure class="media" data-reveal><div class="pair">${b.items.map(i => img(i)).join("")}</div>${cap(b.cap)}</figure>`;
       case "stat": return `<aside class="stat" data-reveal><p class="stat-line"><strong>${esc(b.value)}</strong> ${esc(b.label)}</p><p class="stat-note">${esc(b.note)}</p>${b.link ? `<a class="u" href="${esc(b.link.href)}">${esc(b.link.label)} →</a>` : ""}</aside>`;
       case "scroll": return `<figure class="media" data-reveal>

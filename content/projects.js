@@ -2585,5 +2585,151 @@ window.PROJECTS = [
         "cap": "Caderno e copos da coleção."
       }
     ]
+  },
+  {
+    "slug": "holanda",
+    "type": "grafico",
+    "discipline": "Campanha · Embalagem · Direção de arte",
+    "title": "Holanda",
+    "year": "2021",
+    "brio": false,
+    "summary": "Projeto internacional para a marca de sorvetes da Kibon no México: novos sabores, embalagens e campanha de lançamento.",
+    "cover": {
+      "src": "img/covers/holanda.jpg",
+      "alt": "Dois potes do sorvete Match!, de manga com pimenta, com adesivos ilustrados de uma manga e uma pimenta sobre fundo amarelo"
+    },
+    "hero": {
+      "src": "img/holanda/abertura.jpg",
+      "ratio": "1400/780",
+      "alt": "Logotipo da Holanda em um círculo vermelho cercado de casquinhas e bolas de sorvete sobre fundo amarelo"
+    },
+    "lede": "Estudar a cultura mexicana para criar, do zero, um novo sabor de sorvete e a campanha que apresenta esse sabor ao público.",
+    "intro": [
+      "A Holanda é a marca de sorvetes da Kibon no México. Em 2021, o Projeto Internacional proposto pela Co.De, agência de Comunicação e Design da ESPM Porto Alegre, e pela Agência Origem, da ESPM Rio, fechou uma parceria com a marca. Os estudantes pesquisaram a cultura, os hábitos e o consumo dos mexicanos para propor novos sabores e uma campanha de lançamento.",
+      "Dois grupos participaram, cada um com a sua proposta. Fiz parte da direção de arte do grupo Match!, que propôs uma parceria entre a Holanda e o Tinder."
+    ],
+    "details": [
+      [
+        "Ano",
+        "2021"
+      ],
+      [
+        "Cliente",
+        "Holanda · Kibon México"
+      ],
+      [
+        "Agências",
+        "Co.De (ESPM Porto Alegre) e Agência Origem (ESPM Rio)"
+      ],
+      [
+        "Papel",
+        "Direção de arte, grupo Match!"
+      ],
+      [
+        "Entregas",
+        "Sabor, embalagem, filme de lançamento"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "image",
+        "src": "img/holanda/projeto-briefing-grupo-1.jpg",
+        "ratio": "1400/2043",
+        "alt": "Apresentação do projeto: o contexto do Projeto Internacional, o briefing da Holanda e o conceito do grupo Lucha Libre",
+        "cap": "O projeto, o briefing e o conceito do grupo Lucha Libre."
+      },
+      {
+        "type": "video",
+        "src": "img/holanda/filme-lucha-libre.mp4",
+        "poster": "img/holanda/filme-lucha-libre-poster.jpg",
+        "ratio": "16/9",
+        "cap": "Filme do grupo Lucha Libre."
+      },
+      {
+        "type": "image",
+        "src": "img/holanda/grupo-1-embalagens-grupo-2.jpg",
+        "ratio": "1400/2467",
+        "alt": "Potes da edição limitada do grupo Lucha Libre, com máscaras de luta livre, e o conceito do grupo Match!",
+        "cap": "Embalagens do grupo Lucha Libre e o conceito do grupo Match!."
+      },
+      {
+        "type": "video",
+        "src": "img/holanda/filme-match.mp4",
+        "poster": "img/holanda/filme-match-poster.jpg",
+        "ratio": "636/360",
+        "cap": "Filme do grupo Match!, do qual participei."
+      },
+      {
+        "type": "image",
+        "src": "img/holanda/grupo-2-embalagens.jpg",
+        "ratio": "1400/1330",
+        "alt": "Potes do sorvete Match! de manga com pimenta, com adesivos ilustrados de uma pimenta e uma manga",
+        "cap": "Embalagem do sabor manga com pimenta, do grupo Match!."
+      },
+      {
+        "type": "list",
+        "h": "Ficha técnica · Grupo Match!",
+        "items": [
+          [
+            "Gestão de projeto",
+            "Jean Borges"
+          ],
+          [
+            "Direção de arte",
+            "Isabella Bottega, Jean Borges, Pedro Peixoto, Pedro Lima, Caio Dreyer, Vitória Simon e João Vitor"
+          ],
+          [
+            "Redação",
+            "Vanessa"
+          ],
+          [
+            "Produção audiovisual",
+            "Pedro Macedo"
+          ],
+          [
+            "Planejamento",
+            "Alice Groh"
+          ]
+        ]
+      },
+      {
+        "type": "list",
+        "h": "Ficha técnica · Grupo Lucha Libre",
+        "items": [
+          [
+            "Gestão de projeto",
+            "Marina Gadea"
+          ],
+          [
+            "Pesquisa",
+            "Amanda Chagas, Anita Hoppe, Bárbara Apollo, Carolina Cramer e Marina Gadea"
+          ],
+          [
+            "Direção de arte",
+            "Caroline Amaral, Lauren Pacheco e Ricardo Chies"
+          ],
+          [
+            "Figurino",
+            "Caroline Amaral"
+          ],
+          [
+            "Narração",
+            "Carolina Cramer"
+          ],
+          [
+            "Ilustração",
+            "Lauren Pacheco"
+          ],
+          [
+            "Redação",
+            "Dimmy Medeiros"
+          ],
+          [
+            "Produção audiovisual",
+            "Bernardo Appel"
+          ]
+        ]
+      }
+    ]
   }
 ];
