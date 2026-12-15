@@ -2346,7 +2346,7 @@ window.PROJECTS_EN = [
     "lede": "Simple shapes and bright colors to show that renovating a space also rebuilds the world of the people who live in it.",
     "intro": [
       "DU99 is a social impact organization founded in Porto Alegre, Brazil, by architect Aline Fuhrmeister. It starts from one figure: only 1% of the population has access to an architecture project. To bring architecture to the other 99%, DU99 organizes volunteer work days that renovate spaces for institutions and communities free of charge.",
-      "In the first semester of 2021, DU99 was a client of Co.De, ESPM's student communication and design agency. The project brought together a social media campaign and a branded product collection. I was working in art direction at the agency."
+      "In the first semester of 2021, DU99 was a client of Co.De, ESPM's student communication and design agency. The project brought together a social media campaign and a branded product collection, and I worked on art direction for both."
     ],
     "details": [
       [

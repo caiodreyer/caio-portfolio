@@ -2372,7 +2372,7 @@ window.PROJECTS = [
     "lede": "Formas simples e cores vivas para contar que reformar um espaço também é reconstruir o mundo de quem vive nele.",
     "intro": [
       "A DU99 é uma entidade de impacto social criada em Porto Alegre pela arquiteta Aline Fuhrmeister. Ela parte de um dado: só 1% da população tem acesso a um projeto de arquitetura. Para levar arquitetura aos outros 99%, a DU99 organiza mutirões solidários que reformam gratuitamente espaços de instituições e comunidades.",
-      "No primeiro semestre de 2021, a DU99 foi cliente da Co.De, a agência de Comunicação e Design da ESPM, formada por estudantes. O projeto reuniu uma campanha para as redes sociais e uma coleção de produtos com a marca. Eu atuava na direção de arte da agência."
+      "No primeiro semestre de 2021, a DU99 foi cliente da Co.De, a agência de Comunicação e Design da ESPM, formada por estudantes. O projeto reuniu uma campanha para as redes sociais e uma coleção de produtos com a marca, e atuei na direção de arte das duas frentes."
     ],
     "details": [
       [
