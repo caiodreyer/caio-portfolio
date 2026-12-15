@@ -2563,7 +2563,7 @@ window.PROJECTS_EN = [
   {
     "slug": "holanda",
     "discipline": "Campaign · Packaging · Art direction",
-    "title": "Holanda",
+    "title": "Holanda (Kibon Mexico)",
     "summary": "An international project for Kibon's ice cream brand in Mexico: new flavors, packaging and a launch campaign.",
     "cover": {
       "src": "img/covers/holanda.jpg",

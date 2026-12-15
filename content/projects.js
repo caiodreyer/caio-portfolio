@@ -2590,7 +2590,7 @@ window.PROJECTS = [
     "slug": "holanda",
     "type": "grafico",
     "discipline": "Campanha · Embalagem · Direção de arte",
-    "title": "Holanda",
+    "title": "Holanda (Kibon México)",
     "year": "2021",
     "brio": false,
     "summary": "Projeto internacional para a marca de sorvetes da Kibon no México: novos sabores, embalagens e campanha de lançamento.",
