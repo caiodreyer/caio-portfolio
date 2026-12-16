@@ -184,6 +184,7 @@ window.SITE_EN = {
       { name: "Dr. Carlos Parra", sector: "Integrative and orthomolecular medicine", kind: "Instagram carousels", year: "2025–26", case: "carlos-parra" },
       { name: "Dr. Cristiano Cruz", sector: "Nutrology and orthopedics", kind: "Instagram carousels", year: "2025–26", case: "cristiano-carrosseis" },
       { name: "Dr. Maysa Penteado", sector: "Nutrology", kind: "Instagram carousels", year: "2025", case: "maysa-penteado" },
+      { name: "Dr. Alexandra Galhardo", sector: "Weight loss and longevity", kind: "Instagram carousels", year: "2025–26", case: "alexandra-carrosseis" },
       { name: "Grupo Brio and BRIO Lab", sector: "The agency's own communication", kind: "Carousels and manifestos", year: "2025–26", case: "grupo-brio-institucional" }
     ]
   }

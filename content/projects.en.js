@@ -2235,6 +2235,134 @@ window.PROJECTS_EN = [
     ]
   },
   {
+    "slug": "alexandra-carrosseis",
+    "type": "grafico",
+    "discipline": "Social media",
+    "title": "Dr. Alexandra Galhardo: carousels",
+    "year": "2025–26",
+    "brio": true,
+    "summary": "Warm-toned carousels with an editorial serif that talk about weight loss, skin and calendar moments in the doctor's own voice.",
+    "cover": {
+      "src": "img/covers/alexandra-carrosseis.jpg",
+      "alt": "Three Dr. Alexandra Galhardo carousel covers in a grid on a neutral background"
+    },
+    "hero": {
+      "src": "img/heroes/alexandra-carrosseis.jpg",
+      "ratio": "2000/860",
+      "alt": "Four cards side by side: It wouldn't be living on salad, coffee and guilt; True beauty is biological; Starting now means; and An anti-inflammatory routine isn't a miracle shot"
+    },
+    "lede": "The same calm, editorial tone as the landing page, carried over to Instagram.",
+    "intro": [
+      "Besides the landing page, the work with Dr. Alexandra Galhardo at Grupo Brio included her Instagram carousels. Her audience is mostly women, with a focus on weight loss, hormonal health and longevity. The carousels use moments in the year, such as January trips and Carnival, to talk about treatment without promising shortcuts."
+    ],
+    "details": [
+      [
+        "Period",
+        "2025 — 2026"
+      ],
+      [
+        "Client",
+        "Dr. Alexandra Galhardo"
+      ],
+      [
+        "Made at",
+        "Grupo Brio"
+      ],
+      [
+        "Field",
+        "Weight loss and longevity"
+      ],
+      [
+        "Deliverables",
+        "Instagram carousels"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "h": "Visual direction",
+        "p": [
+          "The photos follow a palette of beige, sand and brown, with soft light and scenes of Pilates, food and the beach. Headlines use an editorial serif with words in bold italic, and supporting text sits in a simple sans. The header with the doctor's name and registration, the thin rules and the arrow at the bottom repeat on every card and act as the brand's frame.",
+          "Some carousels are written in the first person, as if the doctor were answering a patient. When the content has steps or pillars, it becomes a diagram over the photo: a triangle for the three Glow Up pillars, a circle of phrases and an arrow cycle for what changes when treatment begins."
+        ]
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/alexandra-carrosseis/",
+        "files": [
+          "emagrecer-1",
+          "emagrecer-2",
+          "emagrecer-3",
+          "emagrecer-4",
+          "emagrecer-5",
+          "emagrecer-6"
+        ],
+        "label": "If I wanted to lose weight today carousel",
+        "titles": [
+          "If I wanted to lose weight today, as a doctor, what would I actually do?",
+          "It wouldn't be living on salad, coffee and guilt. It would be starting by adjusting the body, not punishing it.",
+          "First step: organize carbohydrates. Fewer ultra-processed foods, more real food.",
+          "Second step: water throughout the day + daily movement. The body wasn't made to stand still.",
+          "Sleep becomes part of the treatment. Going to bed early organizes the hormones that regulate hunger, weight and energy.",
+          "An anti-inflammatory routine isn't a miracle shot. Maybe the problem isn't a lack of effort. Maybe what's missing is a medical strategy."
+        ],
+        "cap": "If I wanted to lose weight today."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/alexandra-carrosseis/",
+        "files": [
+          "glow-1",
+          "glow-2",
+          "glow-3",
+          "glow-4",
+          "glow-5",
+          "glow-6",
+          "glow-7"
+        ],
+        "label": "Carnival Glow Up carousel",
+        "titles": [
+          "Your Carnival “Glow Up” starts from within.",
+          "True beauty is biological, not cosmetic. Three pillars: skin quality, systemic anti-inflammation and metabolic vigor.",
+          "“Silk” skin (PDRN + exosomes).",
+          "Firm body (tone and contour).",
+          "Rested look (stress management).",
+          "The cherry on top: with regenerated skin and an active metabolism, the whole look changes.",
+          "There's still time to start our Intensive Preparation Protocol (skin + energy)."
+        ],
+        "cap": "Carnival Glow Up."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/alexandra-carrosseis/",
+        "files": [
+          "tempo-1",
+          "tempo-2",
+          "tempo-3",
+          "tempo-4",
+          "tempo-5",
+          "tempo-6"
+        ],
+        "label": "There's still time carousel",
+        "titles": [
+          "“Doctor, I have a trip booked for January… is there still time to lose weight before then?”",
+          "Yes, there's still time. December doesn't have to be the “I'll deal with it later” month.",
+          "I care for women with personalized treatment, based on how their bodies really work.",
+          "It's not just about diet and training. It's about regulating hunger, satiety, energy and hormonal balance.",
+          "Starting now means: traveling lighter, having energy, regaining self-esteem and starting January feeling good.",
+          "If you want to start January at your best, there's still time."
+        ],
+        "cap": "There's still time · January trips."
+      }
+    ]
+  },
+  {
     "slug": "riki-imunizadora",
     "type": "grafico",
     "discipline": "Social media",

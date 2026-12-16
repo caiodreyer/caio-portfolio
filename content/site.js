@@ -194,6 +194,7 @@ window.SITE = {
       { name: "Dr. Carlos Parra", sector: "Medicina integrativa e ortomolecular", kind: "Carrosséis para Instagram", year: "2025–26", case: "carlos-parra" },
       { name: "Dr. Cristiano Cruz", sector: "Nutrologia e Ortopedia", kind: "Carrosséis para Instagram", year: "2025–26", case: "cristiano-carrosseis" },
       { name: "Dra. Maysa Penteado", sector: "Nutrologia", kind: "Carrosséis para Instagram", year: "2025", case: "maysa-penteado" },
+      { name: "Dra. Alexandra Galhardo", sector: "Emagrecimento e longevidade", kind: "Carrosséis para Instagram", year: "2025–26", case: "alexandra-carrosseis" },
       { name: "Grupo Brio e BRIO Lab", sector: "Comunicação da própria agência", kind: "Carrosséis e manifestos", year: "2025–26", case: "grupo-brio-institucional" }
     ]
   }

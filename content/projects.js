@@ -2258,6 +2258,134 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "alexandra-carrosseis",
+    "type": "grafico",
+    "discipline": "Social media",
+    "title": "Dra. Alexandra Galhardo: carrosséis",
+    "year": "2025–26",
+    "brio": true,
+    "summary": "Carrosséis em tons quentes e serifa editorial que falam de emagrecimento, pele e datas do calendário com a voz da própria médica.",
+    "cover": {
+      "src": "img/covers/alexandra-carrosseis.jpg",
+      "alt": "Três capas de carrossel da Dra. Alexandra Galhardo em grade sobre fundo neutro"
+    },
+    "hero": {
+      "src": "img/heroes/alexandra-carrosseis.jpg",
+      "ratio": "2000/860",
+      "alt": "Quatro cards lado a lado: Não seria viver de salada, café e culpa; A verdadeira beleza é biológica; Começar agora significa; e Rotina anti-inflamatória não é shot milagroso"
+    },
+    "lede": "O mesmo tom calmo e editorial da landing page, levado para o Instagram.",
+    "intro": [
+      "Além da landing page, o trabalho com a Dra. Alexandra Galhardo no Grupo Brio incluiu os carrosséis do Instagram. Ela atende um público majoritariamente feminino, com foco em emagrecimento, saúde hormonal e longevidade. Os carrosséis aproveitam momentos do ano, como as viagens de janeiro e o Carnaval, para falar de tratamento sem promessas de atalho."
+    ],
+    "details": [
+      [
+        "Período",
+        "2025 — 2026"
+      ],
+      [
+        "Cliente",
+        "Dra. Alexandra Galhardo"
+      ],
+      [
+        "Feito no",
+        "Grupo Brio"
+      ],
+      [
+        "Área",
+        "Emagrecimento e longevidade"
+      ],
+      [
+        "Entregas",
+        "Carrosséis para Instagram"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "h": "Direção visual",
+        "p": [
+          "As fotos seguem uma paleta de bege, areia e marrom, com luz suave e cenas de pilates, comida e praia. Os títulos usam uma serifa editorial com palavras em itálico negrito, e o texto de apoio fica em uma sans simples. O cabeçalho com nome e registro da médica, as linhas finas e a seta no rodapé se repetem em todos os cards e funcionam como moldura da marca.",
+          "Alguns carrosséis são escritos em primeira pessoa, como se a médica respondesse a uma paciente. Quando o conteúdo tem etapas ou pilares, ele vira diagrama sobre a foto: um triângulo para os três pilares do Glow Up, um círculo de frases e um ciclo em setas para o que muda ao começar o tratamento."
+        ]
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/alexandra-carrosseis/",
+        "files": [
+          "emagrecer-1",
+          "emagrecer-2",
+          "emagrecer-3",
+          "emagrecer-4",
+          "emagrecer-5",
+          "emagrecer-6"
+        ],
+        "label": "Carrossel Se eu quisesse emagrecer hoje",
+        "titles": [
+          "Se eu quisesse emagrecer hoje, como médica, o que eu faria de verdade?",
+          "Não seria viver de salada, café e culpa. Seria começar ajustando o corpo, não punindo ele.",
+          "Primeiro passo: organizar carboidratos. Menos ultraprocessados, mais comida de verdade.",
+          "Segundo passo: água ao longo do dia + movimento diário. Corpo não foi feito para ficar parado.",
+          "Sono entra como tratamento. Dormir cedo organiza hormônios que regulam fome, peso e energia.",
+          "Rotina anti-inflamatória não é shot milagroso. Talvez o problema não seja falta de esforço. Talvez falte estratégia médica."
+        ],
+        "cap": "Se eu quisesse emagrecer hoje."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/alexandra-carrosseis/",
+        "files": [
+          "glow-1",
+          "glow-2",
+          "glow-3",
+          "glow-4",
+          "glow-5",
+          "glow-6",
+          "glow-7"
+        ],
+        "label": "Carrossel Glow Up de Carnaval",
+        "titles": [
+          "O seu “Glow Up” de Carnaval começa por dentro.",
+          "A verdadeira beleza é biológica, não cosmética. Três pilares: qualidade de pele, desinflamação sistêmica e vigor metabólico.",
+          "Pele de “Seda” (PDRN + Exossomos).",
+          "Corpo Firme (Tônus e Contorno).",
+          "Semblante Descansado (Gestão de Stress).",
+          "A Cereja do Bolo: com a pele regenerada e o metabolismo ativo, a produção muda.",
+          "Ainda há tempo para iniciar o nosso Protocolo de Preparação Intensiva (Derme + Energia)."
+        ],
+        "cap": "Glow Up de Carnaval."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/alexandra-carrosseis/",
+        "files": [
+          "tempo-1",
+          "tempo-2",
+          "tempo-3",
+          "tempo-4",
+          "tempo-5",
+          "tempo-6"
+        ],
+        "label": "Carrossel Ainda dá tempo",
+        "titles": [
+          "“Dra, eu tenho viagem marcada pra janeiro… ainda dá tempo de emagrecer até lá?”",
+          "Sim, ainda dá. Dezembro não precisa ser o mês do “depois eu vejo”.",
+          "Eu acompanho mulheres com tratamento personalizado, baseado em como o corpo delas realmente funciona.",
+          "Não é só sobre dieta e treino. É sobre regular fome, saciedade, energia e equilíbrio hormonal.",
+          "Começar agora significa: viajar com mais leveza, ter energia, retomar a autoestima e entrar em janeiro se sentindo bem.",
+          "Se você quer chegar em janeiro no seu melhor, ainda dá tempo."
+        ],
+        "cap": "Ainda dá tempo · Viagens de janeiro."
+      }
+    ]
+  },
+  {
     "slug": "riki-imunizadora",
     "type": "grafico",
     "discipline": "Social media",
