@@ -69,10 +69,10 @@
       </div>
     </a>`;
 
-  /* Trabalhos agrupados por seção (UX/UI primeiro, depois Design gráfico) */
+  /* Trabalhos agrupados por seção (Design gráfico primeiro, depois UX/UI) */
   const groups = f => {
     const ft = featured(), show = ft && (f === "todos" || f === ft.type);
-    return (show ? featCard(ft) : "") + (f === "todos" ? Object.keys(TYPE) : [f]).map(k => `
+    return (show ? featCard(ft) : "") + (f === "todos" ? ["grafico", "web"] : [f]).map(k => `
     <div class="work-group" aria-labelledby="g-${k}">
       <h3 class="group-title" id="g-${k}">${esc(TYPE[k])}<sup>${count(k)}</sup></h3>
       <div class="grid">${P.filter(p => p.type === k && !(show && p === ft)).map(card).join("")}</div>
@@ -103,7 +103,7 @@
       <div class="work-head">
         <h2 id="work-title">${esc(U.selectedWork)}<sup>${P.length}</sup></h2>
         <div class="chips" role="group" aria-label="${esc(U.filterLabel)}">
-          ${["todos", "web", "grafico"].map(t => `<button type="button" class="chip" data-filter="${t}" aria-pressed="${t === filter}">${esc(t === "todos" ? U.all : TYPE[t])}<span>${count(t)}</span></button>`).join("")}
+          ${["todos", "grafico", "web"].map(t => `<button type="button" class="chip" data-filter="${t}" aria-pressed="${t === filter}">${esc(t === "todos" ? U.all : TYPE[t])}<span>${count(t)}</span></button>`).join("")}
         </div>
       </div>
       <div class="work-groups" id="grid">${groups(filter)}</div>

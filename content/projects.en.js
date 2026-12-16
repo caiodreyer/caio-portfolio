@@ -2970,8 +2970,11 @@ window.PROJECTS_EN = [
   },
   {
     "slug": "du99",
+    "type": "grafico",
     "discipline": "Campaign · Art direction",
     "title": "DU99",
+    "year": "2021",
+    "brio": false,
     "summary": "An illustrated campaign and a product collection for an organization that brings community architecture to people who have no access to it.",
     "cover": {
       "src": "img/covers/du99.jpg",
@@ -3201,8 +3204,11 @@ window.PROJECTS_EN = [
   },
   {
     "slug": "holanda",
+    "type": "grafico",
     "discipline": "Campaign · Packaging · Art direction",
     "title": "Holanda (Kibon Mexico)",
+    "year": "2021",
+    "brio": false,
     "summary": "An international project for Kibon's ice cream brand in Mexico: new flavors, packaging and a launch campaign.",
     "cover": {
       "src": "img/covers/holanda.jpg",
