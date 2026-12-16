@@ -21,5 +21,6 @@ window.PALETTES = {
   "sunset-verano": ["#34341E", "#6A734B", "#BD3F77", "#D2864A", "#F8E9BD"],
   "psel-code": ["#423D39", "#825C53", "#AE8672", "#7B9EB4", "#D9CDB6"],
   "du99": ["#4CAA5C", "#E48112", "#7E8D92", "#E2D384", "#EBE3C7"],
-  "holanda": ["#FD0909", "#D53738", "#FDC928", "#F36E58", "#EAD8A6"]
+  "holanda": ["#FD0909", "#D53738", "#FDC928", "#F36E58", "#EAD8A6"],
+  "carlos-parra": ["#050608", "#262927", "#585653", "#A7948A", "#DBD6CC"]
 };

@@ -1887,6 +1887,129 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "carlos-parra",
+    "type": "grafico",
+    "discipline": "Social media",
+    "title": "Dr. Carlos Parra",
+    "year": "2025–26",
+    "brio": true,
+    "summary": "Carrosséis que explicam, com fotografia editorial e frases curtas, por que cansaço, sono ruim e ansiedade podem ter origem no corpo.",
+    "cover": {
+      "src": "img/covers/carlos-parra.jpg",
+      "alt": "Três capas de carrossel do Dr. Carlos Parra em grade sobre fundo neutro"
+    },
+    "hero": {
+      "src": "img/heroes/carlos-parra.jpg",
+      "ratio": "2000/860",
+      "alt": "Quatro cards lado a lado: Se sua cabeça parece pesada, Quando o cortisol está desregulado, A roupa que não entra e Esse verão ainda pode ser diferente"
+    },
+    "lede": "Sintomas que parecem da cabeça, explicados a partir do corpo.",
+    "intro": [
+      "O Dr. Carlos Parra é médico com atuação em medicina integrativa e ortomolecular. No Instagram, ele fala com pessoas que convivem com cabeça pesada, sono que não descansa e ansiedade, e muitas vezes tratam esses sinais como algo só emocional. O conteúdo precisava mostrar a origem fisiológica desses sintomas de um jeito próximo, sem tom de alarme."
+    ],
+    "details": [
+      [
+        "Período",
+        "2025 — 2026"
+      ],
+      [
+        "Cliente",
+        "Dr. Carlos Parra"
+      ],
+      [
+        "Feito no",
+        "Grupo Brio"
+      ],
+      [
+        "Área",
+        "Medicina integrativa e ortomolecular"
+      ],
+      [
+        "Entregas",
+        "Carrosséis para Instagram"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "h": "Direção visual",
+        "p": [
+          "A base é a fotografia editorial, com luz natural e tons frios e neutros, que mostra pessoas cansadas, deitadas ou distantes, longe da imagem de consultório. Os retratos do próprio médico abrem e fecham os carrosséis, colocando um rosto por trás da explicação.",
+          "Os títulos usam uma sans leve em tamanho grande, e as palavras-chave aparecem em negrito sublinhado, para que a ideia principal seja lida mesmo de relance. Em alguns cards entram elementos de interface, como um balão de comentário com o perfil do médico, o menu de copiar e colar do celular e um card no formato de post, que aproximam o conteúdo da linguagem das redes.",
+          "O carrossel de janeiro muda o cenário para o verão, com praia, mar e luz de fim de tarde, e liga a ansiedade às pressões da estação."
+        ]
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/carlos-parra/",
+        "files": [
+          "inflamacao-1",
+          "inflamacao-2",
+          "inflamacao-3",
+          "inflamacao-4",
+          "inflamacao-5",
+          "inflamacao-6"
+        ],
+        "label": "Carrossel Inflamação silenciosa",
+        "titles": [
+          "Se sua cabeça parece pesada, seu corpo pode estar inflamado.",
+          "A inflamação silenciosa altera neurotransmissores e reduz a clareza mental.",
+          "Ela interfere diretamente no foco, na memória e na estabilidade emocional.",
+          "Oscilações de energia tornam a mente instável e criam sensação de distração constante.",
+          "Muitas vezes parece psicológico, mas tem origem fisiológica.",
+          "Reduzir a inflamação é o primeiro passo para recuperar clareza e estabilidade mental."
+        ],
+        "cap": "Inflamação silenciosa."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/carlos-parra/",
+        "files": [
+          "glicose-1",
+          "glicose-2",
+          "glicose-3",
+          "glicose-4",
+          "glicose-5"
+        ],
+        "label": "Carrossel Quedas de glicose na madrugada",
+        "titles": [
+          "Quedas de glicose durante a madrugada forçam o corpo a te despertar para corrigir energia.",
+          "Quando o cortisol está desregulado, o sono fica leve, fragmentado e você acorda cansado.",
+          "Um fígado sobrecarregado trabalha demais à noite, impedindo o corpo de entrar em reparo profundo.",
+          "O resultado é um corpo que não recupera, mesmo dormindo horas suficientes.",
+          "O tratamento começa regulando energia, cortisol e função hepática, não com mais melatonina."
+        ],
+        "cap": "Quedas de glicose na madrugada."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/carlos-parra/",
+        "files": [
+          "ansiedade-1",
+          "ansiedade-2",
+          "ansiedade-3",
+          "ansiedade-4",
+          "ansiedade-5"
+        ],
+        "label": "Carrossel Ansiedade silenciosa",
+        "titles": [
+          "Janeiro chegou. O verão segue, os convites aumentam, o calor aperta. E junto disso vem algo que quase ninguém vê: a ansiedade silenciosa.",
+          "A roupa que não entra. O espelho que machuca. A vontade de aproveitar, mas o medo de tirar a camiseta ou a saída de praia é maior.",
+          "Você começa a se afastar enquanto tenta disfarçar o desconforto. Isso não é falta de força de vontade.",
+          "Quando hormônios, inflamação e metabolismo estão desregulados, o corpo não responde. A solução real começa de dentro para fora.",
+          "Esse verão ainda pode ser diferente. De leveza, não de vergonha. A mudança começa agora. Vamos conversar?"
+        ],
+        "cap": "Ansiedade silenciosa · Janeiro."
+      }
+    ]
+  },
+  {
     "slug": "riki-imunizadora",
     "type": "grafico",
     "discipline": "Social media",

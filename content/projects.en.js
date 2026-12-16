@@ -1864,6 +1864,129 @@ window.PROJECTS_EN = [
     ]
   },
   {
+    "slug": "carlos-parra",
+    "type": "grafico",
+    "discipline": "Social media",
+    "title": "Dr. Carlos Parra",
+    "year": "2025–26",
+    "brio": true,
+    "summary": "Carousels that use editorial photography and short phrases to explain why fatigue, poor sleep and anxiety can start in the body.",
+    "cover": {
+      "src": "img/covers/carlos-parra.jpg",
+      "alt": "Three Dr. Carlos Parra carousel covers in a grid on a neutral background"
+    },
+    "hero": {
+      "src": "img/heroes/carlos-parra.jpg",
+      "ratio": "2000/860",
+      "alt": "Four cards side by side: If your head feels heavy, When cortisol is off balance, The clothes that don't fit and This summer can still be different"
+    },
+    "lede": "Symptoms that seem to come from the mind, explained through the body.",
+    "intro": [
+      "Dr. Carlos Parra is a physician working in integrative and orthomolecular medicine. On Instagram, he speaks to people living with brain fog, sleep that doesn't restore them and anxiety, who often treat these signs as purely emotional. The content needed to show the physiological origin of these symptoms in an approachable way, without sounding alarming."
+    ],
+    "details": [
+      [
+        "Period",
+        "2025 — 2026"
+      ],
+      [
+        "Client",
+        "Dr. Carlos Parra"
+      ],
+      [
+        "Made at",
+        "Grupo Brio"
+      ],
+      [
+        "Field",
+        "Integrative and orthomolecular medicine"
+      ],
+      [
+        "Deliverables",
+        "Instagram carousels"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "h": "Visual direction",
+        "p": [
+          "The foundation is editorial photography, with natural light and cool, neutral tones, showing people who are tired, lying down or distant, far from the clinic setting. Portraits of the doctor himself open and close the carousels, putting a face behind the explanation.",
+          "Headlines use a light sans at a large size, and key words appear in bold and underlined, so the main idea can be read at a glance. Some cards bring in interface elements, such as a comment bubble with the doctor's profile, the phone's copy and paste menu and a post-style card, bringing the content closer to the language of social media.",
+          "The January carousel moves the setting to summer, with beach, sea and late-afternoon light, and connects anxiety to the pressures of the season."
+        ]
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/carlos-parra/",
+        "files": [
+          "inflamacao-1",
+          "inflamacao-2",
+          "inflamacao-3",
+          "inflamacao-4",
+          "inflamacao-5",
+          "inflamacao-6"
+        ],
+        "label": "Silent inflammation carousel",
+        "titles": [
+          "If your head feels heavy, your body may be inflamed.",
+          "Silent inflammation alters neurotransmitters and reduces mental clarity.",
+          "It directly affects focus, memory and emotional stability.",
+          "Energy swings make the mind unstable and create a feeling of constant distraction.",
+          "It often seems psychological, but it has a physiological origin.",
+          "Reducing inflammation is the first step to regaining clarity and mental stability."
+        ],
+        "cap": "Silent inflammation."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/carlos-parra/",
+        "files": [
+          "glicose-1",
+          "glicose-2",
+          "glicose-3",
+          "glicose-4",
+          "glicose-5"
+        ],
+        "label": "Nighttime glucose drops carousel",
+        "titles": [
+          "Glucose drops during the night force the body to wake you up to correct its energy.",
+          "When cortisol is off balance, sleep becomes light and fragmented, and you wake up tired.",
+          "An overloaded liver works too hard at night, keeping the body from entering deep repair.",
+          "The result is a body that doesn't recover, even after enough hours of sleep.",
+          "Treatment starts by regulating energy, cortisol and liver function, not with more melatonin."
+        ],
+        "cap": "Nighttime glucose drops."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/carlos-parra/",
+        "files": [
+          "ansiedade-1",
+          "ansiedade-2",
+          "ansiedade-3",
+          "ansiedade-4",
+          "ansiedade-5"
+        ],
+        "label": "Silent anxiety carousel",
+        "titles": [
+          "January is here. Summer goes on, invitations pile up, the heat rises. And with it comes something almost no one sees: silent anxiety.",
+          "The clothes that don't fit. The mirror that hurts. The wish to enjoy it, but the fear of taking off the T-shirt or the cover-up is bigger.",
+          "You start pulling away while trying to hide the discomfort. That's not a lack of willpower.",
+          "When hormones, inflammation and metabolism are off balance, the body doesn't respond. The real solution starts from the inside out.",
+          "This summer can still be different. Lightness, not shame. Change starts now. Shall we talk?"
+        ],
+        "cap": "Silent anxiety · January."
+      }
+    ]
+  },
+  {
     "slug": "riki-imunizadora",
     "type": "grafico",
     "discipline": "Social media",

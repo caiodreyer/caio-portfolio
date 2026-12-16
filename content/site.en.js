@@ -181,6 +181,7 @@ window.SITE_EN = {
       { name: "Hospital Piltcher", sector: "Hospital · Pelotas, Brazil", kind: "Instagram campaigns", year: "2025–26", case: "hospital-piltcher" },
       { name: "Dr. Otávio Piltcher", sector: "Otolaryngology", kind: "Instagram carousels", year: "2025–26", case: "otavio-piltcher" },
       { name: "Núcleo GA", sector: "Preventive medicine and metabolic health", kind: "Instagram carousels", year: "2025–26", case: "nucleo-ga" },
+      { name: "Dr. Carlos Parra", sector: "Integrative and orthomolecular medicine", kind: "Instagram carousels", year: "2025–26", case: "carlos-parra" },
       { name: "Grupo Brio and BRIO Lab", sector: "The agency's own communication", kind: "Carousels and manifestos", year: "2025–26", case: "grupo-brio-institucional" }
     ]
   }
