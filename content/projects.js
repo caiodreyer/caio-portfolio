@@ -2010,6 +2010,152 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "cristiano-carrosseis",
+    "type": "grafico",
+    "discipline": "Social media",
+    "title": "Dr. Cristiano Cruz: carrosséis",
+    "year": "2025–26",
+    "brio": true,
+    "summary": "Carrosséis que usam metáforas, temas do momento e a rotina de quem treina para explicar emagrecimento e saúde hormonal.",
+    "cover": {
+      "src": "img/covers/cristiano-carrosseis.jpg",
+      "alt": "Três capas de carrossel do Dr. Cristiano Cruz em grade sobre fundo neutro"
+    },
+    "hero": {
+      "src": "img/heroes/cristiano-carrosseis.jpg",
+      "ratio": "2000/860",
+      "alt": "Quatro cards lado a lado: Mas não é só o combustível, Focar só em gastar calorias é curto prazo, Todo ano é igual e Entender é o primeiro passo"
+    },
+    "lede": "Um carro esportivo, a academia, o verão e uma polêmica da internet como portas de entrada para falar de metabolismo.",
+    "intro": [
+      "O Dr. Cristiano Cruz é nutrólogo e atua com perda de peso e reposição hormonal. Além da landing page, o trabalho no Grupo Brio incluiu os carrosséis do Instagram. Cada um parte de algo próximo do público, como o treino, o verão ou um assunto que viralizou, e chega ao mesmo ponto: o corpo responde quando é tratado como um todo, e não com atalhos."
+    ],
+    "details": [
+      [
+        "Período",
+        "2025 — 2026"
+      ],
+      [
+        "Cliente",
+        "Dr. Cristiano Cruz"
+      ],
+      [
+        "Feito no",
+        "Grupo Brio"
+      ],
+      [
+        "Especialidade",
+        "Nutrologia e Ortopedia"
+      ],
+      [
+        "Entregas",
+        "Carrosséis para Instagram"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "h": "Direção visual",
+        "p": [
+          "O verde-menta da marca, o mesmo da landing page, marca as palavras-chave dos títulos, sempre em uma sans pesada. Os retratos do médico abrem ou fecham os carrosséis, e o último card convida a seguir a conversa pelo direct.",
+          "Cada tema ganhou um tratamento próprio. No carrossel do carro, fotos de automobilismo em tons frios e esverdeados sustentam a metáfora do combustível, do motor e do piloto. No do treino, os cards se dividem entre foto e painel azul-marinho ou branco, com o texto alinhado ao lado da imagem. O do verão usa fotos de piscina e praia com um diagrama em setas para o ciclo do “Projeto Verão” e um card no formato do app de Notas do celular."
+        ]
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/cristiano-carrosseis/",
+        "files": [
+          "carro-1",
+          "carro-2",
+          "carro-3",
+          "carro-4",
+          "carro-5"
+        ],
+        "label": "Carrossel Seu corpo é como um carro",
+        "titles": [
+          "Seu corpo é como um carro esportivo. Mas muita gente tenta fazer ele funcionar com o combustível errado.",
+          "Pensa comigo. Um carro de alta performance precisa de combustível de qualidade. Com o corpo acontece o mesmo: o combustível é a sua nutrição.",
+          "Mas não é só o combustível. É aqui que entram os hormônios, o sistema de injeção eletrônica do corpo.",
+          "E o piloto? A culpa não é do carro. É da pilotagem.",
+          "Quando você entende que o corpo é uma máquina sofisticada, para de buscar atalhos."
+        ],
+        "cap": "Seu corpo é como um carro."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/cristiano-carrosseis/",
+        "files": [
+          "erro-1",
+          "erro-2",
+          "erro-3",
+          "erro-4",
+          "erro-5",
+          "erro-6",
+          "erro-7"
+        ],
+        "label": "Carrossel O erro que 99% cometem",
+        "titles": [
+          "O erro que 99% cometem ao treinar para emagrecer (uma visão de um médico nutrólogo).",
+          "Você vai à academia para emagrecer. A dedicação existe, o suor também. O resultado não acompanha. Por quê?",
+          "Focar só em “gastar” calorias é curto prazo.",
+          "Sem fortalecer, as articulações acabam ficando sobrecarregadas.",
+          "O erro não é fazer cardio. O erro é fazer somente cardio.",
+          "Musculação + cardio. Não é um contra o outro.",
+          "Entender é o primeiro passo. Aplicar do jeito certo é o segundo."
+        ],
+        "cap": "O erro que 99% cometem ao treinar para emagrecer."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/cristiano-carrosseis/",
+        "files": [
+          "inimigo-1",
+          "inimigo-2",
+          "inimigo-3",
+          "inimigo-4",
+          "inimigo-5"
+        ],
+        "label": "Carrossel Seu corpo não é seu inimigo",
+        "titles": [
+          "Não é sobre o biquíni. É sobre a liberdade de não pensar nele.",
+          "Todo ano é igual. O ciclo do “Projeto Verão” se repete.",
+          "A verdade é que seu corpo não é seu inimigo.",
+          "O plano de transformação que une ciência e resultado.",
+          "Seu verão começa com uma decisão hoje."
+        ],
+        "cap": "Seu corpo não é seu inimigo."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/cristiano-carrosseis/",
+        "files": [
+          "chip-1",
+          "chip-2",
+          "chip-3",
+          "chip-4",
+          "chip-5"
+        ],
+        "label": "Carrossel Chip hormonal",
+        "titles": [
+          "Chip hormonal é bomba de anabolizantes? O assunto viralizou depois da fala da influenciadora Virginia.",
+          "O termo “chip hormonal” soa moderno e seguro.",
+          "Reposição hormonal não significa anabolizante.",
+          "O marketing transformou os hormônios em promessa de juventude.",
+          "O papel do médico é guiar, esclarecer e recusar os atalhos perigosos."
+        ],
+        "cap": "Chip hormonal é bomba de anabolizantes?"
+      }
+    ]
+  },
+  {
     "slug": "riki-imunizadora",
     "type": "grafico",
     "discipline": "Social media",

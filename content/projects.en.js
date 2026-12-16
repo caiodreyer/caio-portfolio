@@ -1987,6 +1987,152 @@ window.PROJECTS_EN = [
     ]
   },
   {
+    "slug": "cristiano-carrosseis",
+    "type": "grafico",
+    "discipline": "Social media",
+    "title": "Dr. Cristiano Cruz: carousels",
+    "year": "2025–26",
+    "brio": true,
+    "summary": "Carousels that use metaphors, trending topics and the routine of people who work out to explain weight loss and hormonal health.",
+    "cover": {
+      "src": "img/covers/cristiano-carrosseis.jpg",
+      "alt": "Three Dr. Cristiano Cruz carousel covers in a grid on a neutral background"
+    },
+    "hero": {
+      "src": "img/heroes/cristiano-carrosseis.jpg",
+      "ratio": "2000/860",
+      "alt": "Four cards side by side: It isn't just the fuel, Focusing only on burning calories is short-term, Every year is the same and Understanding is the first step"
+    },
+    "lede": "A sports car, the gym, summer and an online controversy as ways into talking about metabolism.",
+    "intro": [
+      "Dr. Cristiano Cruz is a nutrition physician working with weight loss and hormone replacement. Besides the landing page, the work at Grupo Brio included his Instagram carousels. Each one starts from something close to the audience, such as training, summer or a topic that went viral, and arrives at the same point: the body responds when it is treated as a whole, not with shortcuts."
+    ],
+    "details": [
+      [
+        "Period",
+        "2025 — 2026"
+      ],
+      [
+        "Client",
+        "Dr. Cristiano Cruz"
+      ],
+      [
+        "Made at",
+        "Grupo Brio"
+      ],
+      [
+        "Specialty",
+        "Nutrology and orthopedics"
+      ],
+      [
+        "Deliverables",
+        "Instagram carousels"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "h": "Visual direction",
+        "p": [
+          "The brand's mint green, the same as on the landing page, highlights the key words in the headlines, always set in a heavy sans. Portraits of the doctor open or close the carousels, and the last card invites people to continue the conversation by direct message.",
+          "Each topic got its own treatment. In the car carousel, motorsport photos in cool, greenish tones carry the metaphor of fuel, engine and driver. In the training one, the cards are split between a photo and a navy or white panel, with the text set beside the image. The summer one uses pool and beach photos, with an arrow diagram for the “Summer Project” cycle and a card styled like the phone's Notes app."
+        ]
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/cristiano-carrosseis/",
+        "files": [
+          "carro-1",
+          "carro-2",
+          "carro-3",
+          "carro-4",
+          "carro-5"
+        ],
+        "label": "Your body is like a car carousel",
+        "titles": [
+          "Your body is like a sports car. But many people try to run it on the wrong fuel.",
+          "Think about it. A high-performance car needs quality fuel. The body works the same way: the fuel is your nutrition.",
+          "But it isn't just the fuel. This is where hormones come in, the body's electronic fuel injection system.",
+          "And the driver? It isn't the car's fault. It's the driving.",
+          "Once you understand the body is a sophisticated machine, you stop looking for shortcuts."
+        ],
+        "cap": "Your body is like a car."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/cristiano-carrosseis/",
+        "files": [
+          "erro-1",
+          "erro-2",
+          "erro-3",
+          "erro-4",
+          "erro-5",
+          "erro-6",
+          "erro-7"
+        ],
+        "label": "The mistake 99% make carousel",
+        "titles": [
+          "The mistake 99% make when training to lose weight (a nutrition physician's view).",
+          "You go to the gym to lose weight. The dedication is there, and so is the sweat. The results don't follow. Why?",
+          "Focusing only on “burning” calories is short-term.",
+          "Without strengthening, the joints end up overloaded.",
+          "The mistake isn't doing cardio. The mistake is doing only cardio.",
+          "Weight training + cardio. It's not one against the other.",
+          "Understanding is the first step. Applying it the right way is the second."
+        ],
+        "cap": "The mistake 99% make when training to lose weight."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/cristiano-carrosseis/",
+        "files": [
+          "inimigo-1",
+          "inimigo-2",
+          "inimigo-3",
+          "inimigo-4",
+          "inimigo-5"
+        ],
+        "label": "Your body is not your enemy carousel",
+        "titles": [
+          "It's not about the bikini. It's about the freedom of not thinking about it.",
+          "Every year is the same. The “Summer Project” cycle repeats itself.",
+          "The truth is that your body is not your enemy.",
+          "The transformation plan that brings together science and results.",
+          "Your summer starts with a decision today."
+        ],
+        "cap": "Your body is not your enemy."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/cristiano-carrosseis/",
+        "files": [
+          "chip-1",
+          "chip-2",
+          "chip-3",
+          "chip-4",
+          "chip-5"
+        ],
+        "label": "Hormone implant carousel",
+        "titles": [
+          "Is a hormone implant a steroid bomb? The topic went viral after influencer Virginia spoke about it.",
+          "The term “hormone chip” sounds modern and safe.",
+          "Hormone replacement does not mean anabolic steroids.",
+          "Marketing turned hormones into a promise of youth.",
+          "A doctor's role is to guide, clarify and refuse dangerous shortcuts."
+        ],
+        "cap": "Is a hormone implant a steroid bomb?"
+      }
+    ]
+  },
+  {
     "slug": "riki-imunizadora",
     "type": "grafico",
     "discipline": "Social media",
