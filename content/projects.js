@@ -242,146 +242,6 @@ window.PROJECTS = [
     ]
   },
   {
-    "slug": "elemental-performance",
-    "type": "grafico",
-    "discipline": "Social media",
-    "title": "Elemental Performance",
-    "year": "2025–26",
-    "brio": true,
-    "summary": "Carrosséis em preto e branco com laranja vibrante e letreiro pincelado para uma academia de treino acompanhado.",
-    "cover": {
-      "src": "img/covers/elemental-performance.jpg",
-      "alt": "Três capas de carrossel da Elemental Performance em grade sobre fundo neutro"
-    },
-    "hero": {
-      "src": "img/heroes/elemental-performance.jpg",
-      "ratio": "2000/860",
-      "alt": "Quatro cards lado a lado em preto, branco e laranja: Quer evoluir de forma integral, O problema não é repetir sem pensar, alunos mirins e Aqui na Elemental"
-    },
-    "lede": "Uma linguagem de rua e de esporte para vender o oposto do treino genérico.",
-    "intro": [
-      "A Elemental Performance é uma academia que trabalha com treino acompanhado, com poucos alunos por professor. Os carrosséis precisavam deixar claro esse diferencial e convidar para uma avaliação ou aula experimental, falando com quem treina sozinho e não vê evolução."
-    ],
-    "details": [
-      [
-        "Período",
-        "2025 — 2026"
-      ],
-      [
-        "Cliente",
-        "Elemental Performance"
-      ],
-      [
-        "Feito no",
-        "Grupo Brio"
-      ],
-      [
-        "Setor",
-        "Academia e treinamento"
-      ],
-      [
-        "Entregas",
-        "Carrosséis para Instagram"
-      ]
-    ],
-    "blocks": [
-      {
-        "type": "text",
-        "h": "Direção visual",
-        "p": [
-          "Todas as fotos são tratadas em preto e branco com granulado, e o laranja da marca é a única cor: aparece em faixas de texto, em blocos de fundo, no símbolo da Elemental e em degradês que sobem do pé da imagem. Os títulos alternam uma sans larga e geométrica com um letreiro pincelado de tinta escorrendo, que dá o tom mais cru e de rua.",
-          "Pequenos rabiscos à mão, como coroas e contornos ao redor das pessoas, aparecem sobre as fotos e reforçam esse lado espontâneo. Nos carrosséis sobre a própria academia, entram fotos do espaço e da equipe, com o símbolo da marca ao fundo."
-        ]
-      },
-      {
-        "type": "deck",
-        "ratio": "4/5",
-        "multi": true,
-        "dir": "img/elemental-performance/",
-        "files": [
-          "qualquer-1",
-          "qualquer-2",
-          "qualquer-3",
-          "qualquer-4",
-          "qualquer-5"
-        ],
-        "label": "Carrossel Você não merece um treino qualquer",
-        "titles": [
-          "Você não merece um treino qualquer.",
-          "Treinos genéricos acabam não respeitando seu ritmo, limites ou objetivos.",
-          "Aqui na Elemental, cada treino é adaptado ao seu corpo, com atenção individual.",
-          "Cada professor acompanha até 4 alunos por vez.",
-          "Quer evoluir de forma integral? Seu corpo merece esse cuidado. Agende sua avaliação."
-        ],
-        "cap": "Você não merece um treino qualquer."
-      },
-      {
-        "type": "deck",
-        "ratio": "4/5",
-        "multi": true,
-        "dir": "img/elemental-performance/",
-        "files": [
-          "funcionando-1",
-          "funcionando-2",
-          "funcionando-3",
-          "funcionando-4",
-          "funcionando-5"
-        ],
-        "label": "Carrossel Seu treino está funcionando?",
-        "titles": [
-          "Sente que treina bem, mas não vê resultado?",
-          "Treina duro, se esforça, mas parece que nada muda? Não é só você.",
-          "O problema não é repetir sem pensar. O treino precisa de método, adaptação e acompanhamento.",
-          "Na Elemental, cada movimento é corrigido e cada treino é ajustado ao seu corpo e objetivo.",
-          "Quer descobrir se seu treino realmente funciona? Agende sua avaliação personalizada."
-        ],
-        "cap": "Como saber se seu treino está funcionando."
-      },
-      {
-        "type": "deck",
-        "ratio": "4/5",
-        "multi": true,
-        "dir": "img/elemental-performance/",
-        "files": [
-          "grupo-1",
-          "grupo-2",
-          "grupo-3",
-          "grupo-4",
-          "grupo-5"
-        ],
-        "label": "Carrossel Treino acompanhado",
-        "titles": [
-          "Treinar acompanhado aumenta a evolução. Já sabia disso?",
-          "Treinar sozinho aumenta o risco de erro e lesão.",
-          "Na Elemental, com até 4 alunos por professor, cada movimento é corrigido, a intensidade é ajustada e o progresso é monitorado.",
-          "Acompanhamento próximo acelera resultados, evita lesões e garante evolução real.",
-          "Quanto tempo você perde em treinos que não são realmente acompanhados? Agende sua aula experimental."
-        ],
-        "cap": "Treino acompanhado."
-      },
-      {
-        "type": "deck",
-        "ratio": "4/5",
-        "multi": true,
-        "dir": "img/elemental-performance/",
-        "files": [
-          "criancas-1",
-          "criancas-2",
-          "criancas-3",
-          "criancas-4"
-        ],
-        "label": "Carrossel Lugar de criança é brincando",
-        "titles": [
-          "Lugar de criança é brincando… será?",
-          "Muita gente acha que academia não é lugar pra criança. Mas, com orientação, o treino pode ser um dos maiores aliados do crescimento saudável.",
-          "Aqui na Elemental, temos alunos mirins que não apenas treinam: eles se divertem e desenvolvem hábitos que vão levar pra vida.",
-          "Cuidar do corpo e da mente começa ainda cedo. Neste Dia das Crianças, a gente celebra os nossos pequenos atletas."
-        ],
-        "cap": "Lugar de criança é brincando… será? · Dia das Crianças."
-      }
-    ]
-  },
-  {
     "slug": "fabio-pantaleao",
     "type": "web",
     "discipline": "Landing page",
@@ -1359,26 +1219,25 @@ window.PROJECTS = [
     ]
   },
   {
-    "slug": "rosa-casamento",
+    "slug": "elemental-performance",
     "type": "grafico",
-    "discipline": "Design editorial",
-    "title": "Fazenda do Rosa: proposta de casamento",
+    "discipline": "Social media",
+    "title": "Elemental Performance",
     "year": "2025–26",
     "brio": true,
-    "summary": "Apresentação comercial de 30 páginas para vender casamentos à beira-mar na Praia do Rosa, SC.",
+    "summary": "Carrosséis em preto e branco com laranja vibrante e letreiro pincelado para uma academia de treino acompanhado.",
     "cover": {
-      "src": "img/covers/rosa-casamento.jpg",
-      "alt": "Páginas da proposta de casamento da Fazenda do Rosa dispostas sobre fundo neutro"
+      "src": "img/covers/elemental-performance.jpg",
+      "alt": "Três capas de carrossel da Elemental Performance em grade sobre fundo neutro"
     },
     "hero": {
-      "src": "img/rosa-casamento/05.jpg",
-      "ratio": "16/9",
-      "alt": "Página da proposta com foto de uma cerimônia ao ar livre, com convidados e vista para o mar"
+      "src": "img/heroes/elemental-performance.jpg",
+      "ratio": "2000/860",
+      "alt": "Quatro cards lado a lado em preto, branco e laranja: Quer evoluir de forma integral, O problema não é repetir sem pensar, alunos mirins e Aqui na Elemental"
     },
-    "lede": "Uma apresentação que faz o casal imaginar o próprio casamento à beira-mar antes mesmo da primeira visita.",
+    "lede": "Uma linguagem de rua e de esporte para vender o oposto do treino genérico.",
     "intro": [
-      "Proposta comercial de casamento da Fazenda do Rosa, pousada à beira-mar na Praia do Rosa, em Imbituba, SC. A apresentação reúne espaços, gastronomia, experiências, formatos de hospedagem, serviços e depoimentos de clientes.",
-      "A diagramação é editorial: fotografias em página inteira, títulos em caligrafia e um verde-oliva que conversa com a paisagem da pousada."
+      "A Elemental Performance é uma academia que trabalha com treino acompanhado, com poucos alunos por professor. Os carrosséis precisavam deixar claro esse diferencial e convidar para uma avaliação ou aula experimental, falando com quem treina sozinho e não vê evolução."
     ],
     "details": [
       [
@@ -1387,59 +1246,115 @@ window.PROJECTS = [
       ],
       [
         "Cliente",
-        "Fazenda do Rosa"
+        "Elemental Performance"
       ],
       [
         "Feito no",
         "Grupo Brio"
       ],
       [
-        "Entrega",
-        "Apresentação comercial, 30 páginas"
+        "Setor",
+        "Academia e treinamento"
       ],
       [
-        "Local",
-        "Praia do Rosa, SC"
+        "Entregas",
+        "Carrosséis para Instagram"
       ]
     ],
     "blocks": [
       {
-        "type": "deck",
-        "dir": "img/rosa-casamento/",
-        "label": "Proposta de casamento",
-        "cap": "A apresentação completa. Use as setas ou deslize para passar as páginas.",
-        "titles": [
-          "Capa",
-          "Apresentação da proposta",
-          "Casal na cerimônia",
-          "Formatos de casamento",
-          "Cerimônia ao ar livre",
-          "Detalhes do Casamento Maram",
-          "Salão decorado",
-          "Gastronomia Maram",
-          "Experiências com exclusividade",
-          "Experiências com pacotes adicionais",
-          "Dia do noivo",
-          "Brunch da noiva",
-          "Luau à beira-mar",
-          "Luau à noite",
-          "Formatos de hospedagem",
-          "Formato com exclusividade",
-          "Restaurante",
-          "Formato sem exclusividade",
-          "Hidromassagem com vista para o mar",
-          "Outras acomodações",
-          "Suíte decorada",
-          "Cabanas Praia e Mar",
-          "Cabanas Bem-Estar",
-          "Cabanas Jardim",
-          "Eco Suítes",
-          "Serviços inclusos",
-          "Noiva e convidada",
-          "Sugestões",
-          "Festa",
-          "Depoimentos de clientes"
+        "type": "text",
+        "h": "Direção visual",
+        "p": [
+          "Todas as fotos são tratadas em preto e branco com granulado, e o laranja da marca é a única cor: aparece em faixas de texto, em blocos de fundo, no símbolo da Elemental e em degradês que sobem do pé da imagem. Os títulos alternam uma sans larga e geométrica com um letreiro pincelado de tinta escorrendo, que dá o tom mais cru e de rua.",
+          "Pequenos rabiscos à mão, como coroas e contornos ao redor das pessoas, aparecem sobre as fotos e reforçam esse lado espontâneo. Nos carrosséis sobre a própria academia, entram fotos do espaço e da equipe, com o símbolo da marca ao fundo."
         ]
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/elemental-performance/",
+        "files": [
+          "qualquer-1",
+          "qualquer-2",
+          "qualquer-3",
+          "qualquer-4",
+          "qualquer-5"
+        ],
+        "label": "Carrossel Você não merece um treino qualquer",
+        "titles": [
+          "Você não merece um treino qualquer.",
+          "Treinos genéricos acabam não respeitando seu ritmo, limites ou objetivos.",
+          "Aqui na Elemental, cada treino é adaptado ao seu corpo, com atenção individual.",
+          "Cada professor acompanha até 4 alunos por vez.",
+          "Quer evoluir de forma integral? Seu corpo merece esse cuidado. Agende sua avaliação."
+        ],
+        "cap": "Você não merece um treino qualquer."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/elemental-performance/",
+        "files": [
+          "funcionando-1",
+          "funcionando-2",
+          "funcionando-3",
+          "funcionando-4",
+          "funcionando-5"
+        ],
+        "label": "Carrossel Seu treino está funcionando?",
+        "titles": [
+          "Sente que treina bem, mas não vê resultado?",
+          "Treina duro, se esforça, mas parece que nada muda? Não é só você.",
+          "O problema não é repetir sem pensar. O treino precisa de método, adaptação e acompanhamento.",
+          "Na Elemental, cada movimento é corrigido e cada treino é ajustado ao seu corpo e objetivo.",
+          "Quer descobrir se seu treino realmente funciona? Agende sua avaliação personalizada."
+        ],
+        "cap": "Como saber se seu treino está funcionando."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/elemental-performance/",
+        "files": [
+          "grupo-1",
+          "grupo-2",
+          "grupo-3",
+          "grupo-4",
+          "grupo-5"
+        ],
+        "label": "Carrossel Treino acompanhado",
+        "titles": [
+          "Treinar acompanhado aumenta a evolução. Já sabia disso?",
+          "Treinar sozinho aumenta o risco de erro e lesão.",
+          "Na Elemental, com até 4 alunos por professor, cada movimento é corrigido, a intensidade é ajustada e o progresso é monitorado.",
+          "Acompanhamento próximo acelera resultados, evita lesões e garante evolução real.",
+          "Quanto tempo você perde em treinos que não são realmente acompanhados? Agende sua aula experimental."
+        ],
+        "cap": "Treino acompanhado."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/elemental-performance/",
+        "files": [
+          "criancas-1",
+          "criancas-2",
+          "criancas-3",
+          "criancas-4"
+        ],
+        "label": "Carrossel Lugar de criança é brincando",
+        "titles": [
+          "Lugar de criança é brincando… será?",
+          "Muita gente acha que academia não é lugar pra criança. Mas, com orientação, o treino pode ser um dos maiores aliados do crescimento saudável.",
+          "Aqui na Elemental, temos alunos mirins que não apenas treinam: eles se divertem e desenvolvem hábitos que vão levar pra vida.",
+          "Cuidar do corpo e da mente começa ainda cedo. Neste Dia das Crianças, a gente celebra os nossos pequenos atletas."
+        ],
+        "cap": "Lugar de criança é brincando… será? · Dia das Crianças."
       }
     ]
   },
@@ -2522,6 +2437,91 @@ window.PROJECTS = [
           "Se você quer chegar em janeiro no seu melhor, ainda dá tempo."
         ],
         "cap": "Ainda dá tempo · Viagens de janeiro."
+      }
+    ]
+  },
+  {
+    "slug": "rosa-casamento",
+    "type": "grafico",
+    "discipline": "Design editorial",
+    "title": "Fazenda do Rosa: proposta de casamento",
+    "year": "2025–26",
+    "brio": true,
+    "summary": "Apresentação comercial de 30 páginas para vender casamentos à beira-mar na Praia do Rosa, SC.",
+    "cover": {
+      "src": "img/covers/rosa-casamento.jpg",
+      "alt": "Páginas da proposta de casamento da Fazenda do Rosa dispostas sobre fundo neutro"
+    },
+    "hero": {
+      "src": "img/rosa-casamento/05.jpg",
+      "ratio": "16/9",
+      "alt": "Página da proposta com foto de uma cerimônia ao ar livre, com convidados e vista para o mar"
+    },
+    "lede": "Uma apresentação que faz o casal imaginar o próprio casamento à beira-mar antes mesmo da primeira visita.",
+    "intro": [
+      "Proposta comercial de casamento da Fazenda do Rosa, pousada à beira-mar na Praia do Rosa, em Imbituba, SC. A apresentação reúne espaços, gastronomia, experiências, formatos de hospedagem, serviços e depoimentos de clientes.",
+      "A diagramação é editorial: fotografias em página inteira, títulos em caligrafia e um verde-oliva que conversa com a paisagem da pousada."
+    ],
+    "details": [
+      [
+        "Período",
+        "2025 — 2026"
+      ],
+      [
+        "Cliente",
+        "Fazenda do Rosa"
+      ],
+      [
+        "Feito no",
+        "Grupo Brio"
+      ],
+      [
+        "Entrega",
+        "Apresentação comercial, 30 páginas"
+      ],
+      [
+        "Local",
+        "Praia do Rosa, SC"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "deck",
+        "dir": "img/rosa-casamento/",
+        "label": "Proposta de casamento",
+        "cap": "A apresentação completa. Use as setas ou deslize para passar as páginas.",
+        "titles": [
+          "Capa",
+          "Apresentação da proposta",
+          "Casal na cerimônia",
+          "Formatos de casamento",
+          "Cerimônia ao ar livre",
+          "Detalhes do Casamento Maram",
+          "Salão decorado",
+          "Gastronomia Maram",
+          "Experiências com exclusividade",
+          "Experiências com pacotes adicionais",
+          "Dia do noivo",
+          "Brunch da noiva",
+          "Luau à beira-mar",
+          "Luau à noite",
+          "Formatos de hospedagem",
+          "Formato com exclusividade",
+          "Restaurante",
+          "Formato sem exclusividade",
+          "Hidromassagem com vista para o mar",
+          "Outras acomodações",
+          "Suíte decorada",
+          "Cabanas Praia e Mar",
+          "Cabanas Bem-Estar",
+          "Cabanas Jardim",
+          "Eco Suítes",
+          "Serviços inclusos",
+          "Noiva e convidada",
+          "Sugestões",
+          "Festa",
+          "Depoimentos de clientes"
+        ]
       }
     ]
   },

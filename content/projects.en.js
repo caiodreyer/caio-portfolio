@@ -219,146 +219,6 @@ window.PROJECTS_EN = [
     ]
   },
   {
-    "slug": "elemental-performance",
-    "type": "grafico",
-    "discipline": "Social media",
-    "title": "Elemental Performance",
-    "year": "2025–26",
-    "brio": true,
-    "summary": "Black-and-white carousels with vibrant orange and brush lettering for a gym built on coached training.",
-    "cover": {
-      "src": "img/covers/elemental-performance.jpg",
-      "alt": "Three Elemental Performance carousel covers in a grid on a neutral background"
-    },
-    "hero": {
-      "src": "img/heroes/elemental-performance.jpg",
-      "ratio": "2000/860",
-      "alt": "Four cards side by side in black, white and orange: Want to progress as a whole, The problem is repeating without thinking, young students and Here at Elemental"
-    },
-    "lede": "A street and sports language to sell the opposite of a generic workout.",
-    "intro": [
-      "Elemental Performance is a gym built on coached training, with few students per coach. The carousels needed to make that difference clear and invite people to an assessment or trial class, speaking to those who train alone and don't see progress."
-    ],
-    "details": [
-      [
-        "Period",
-        "2025 — 2026"
-      ],
-      [
-        "Client",
-        "Elemental Performance"
-      ],
-      [
-        "Made at",
-        "Grupo Brio"
-      ],
-      [
-        "Sector",
-        "Gym and training"
-      ],
-      [
-        "Deliverables",
-        "Instagram carousels"
-      ]
-    ],
-    "blocks": [
-      {
-        "type": "text",
-        "h": "Visual direction",
-        "p": [
-          "Every photo is treated in grainy black and white, and the brand orange is the only color: it appears in text bands, background blocks, the Elemental symbol and gradients rising from the bottom of the image. Headlines alternate between a wide geometric sans and dripping brush lettering, which sets a rawer, street-style tone.",
-          "Small hand-drawn marks, such as crowns and outlines around people, sit over the photos and reinforce that spontaneous feel. In the carousels about the gym itself, photos of the space and the team come in, with the brand symbol in the background."
-        ]
-      },
-      {
-        "type": "deck",
-        "ratio": "4/5",
-        "multi": true,
-        "dir": "img/elemental-performance/",
-        "files": [
-          "qualquer-1",
-          "qualquer-2",
-          "qualquer-3",
-          "qualquer-4",
-          "qualquer-5"
-        ],
-        "label": "You don't deserve just any workout carousel",
-        "titles": [
-          "You don't deserve just any workout.",
-          "Generic workouts end up ignoring your pace, limits and goals.",
-          "Here at Elemental, every workout is adapted to your body, with individual attention.",
-          "Each coach works with up to 4 students at a time.",
-          "Want to progress as a whole? Your body deserves that care. Book your assessment."
-        ],
-        "cap": "You don't deserve just any workout."
-      },
-      {
-        "type": "deck",
-        "ratio": "4/5",
-        "multi": true,
-        "dir": "img/elemental-performance/",
-        "files": [
-          "funcionando-1",
-          "funcionando-2",
-          "funcionando-3",
-          "funcionando-4",
-          "funcionando-5"
-        ],
-        "label": "Is your training working? carousel",
-        "titles": [
-          "Feel like you train well but don't see results?",
-          "You train hard and put in the effort, but nothing seems to change? It's not just you.",
-          "The problem is repeating without thinking. Training needs method, adaptation and guidance.",
-          "At Elemental, every movement is corrected and every workout is adjusted to your body and goal.",
-          "Want to find out if your training really works? Book your personalized assessment."
-        ],
-        "cap": "How to tell if your training is working."
-      },
-      {
-        "type": "deck",
-        "ratio": "4/5",
-        "multi": true,
-        "dir": "img/elemental-performance/",
-        "files": [
-          "grupo-1",
-          "grupo-2",
-          "grupo-3",
-          "grupo-4",
-          "grupo-5"
-        ],
-        "label": "Coached training carousel",
-        "titles": [
-          "Training with guidance speeds up progress. Did you know that?",
-          "Training alone raises the risk of mistakes and injury.",
-          "At Elemental, with up to 4 students per coach, every movement is corrected, intensity is adjusted and progress is tracked.",
-          "Close guidance speeds up results, prevents injuries and ensures real progress.",
-          "How much time are you losing on workouts nobody really follows? Book a trial class."
-        ],
-        "cap": "Coached training."
-      },
-      {
-        "type": "deck",
-        "ratio": "4/5",
-        "multi": true,
-        "dir": "img/elemental-performance/",
-        "files": [
-          "criancas-1",
-          "criancas-2",
-          "criancas-3",
-          "criancas-4"
-        ],
-        "label": "A child's place is playing carousel",
-        "titles": [
-          "A child's place is playing… or is it?",
-          "Many people think the gym is no place for kids. But with guidance, training can be one of the greatest allies of healthy growth.",
-          "Here at Elemental, our young students don't just train: they have fun and build habits for life.",
-          "Caring for body and mind starts early. This Children's Day, we celebrate our little athletes."
-        ],
-        "cap": "A child's place is playing… or is it? · Children's Day."
-      }
-    ]
-  },
-  {
     "slug": "fabio-pantaleao",
     "type": "web",
     "discipline": "Landing page",
@@ -1336,26 +1196,25 @@ window.PROJECTS_EN = [
     ]
   },
   {
-    "slug": "rosa-casamento",
+    "slug": "elemental-performance",
     "type": "grafico",
-    "discipline": "Editorial design",
-    "title": "Fazenda do Rosa: wedding proposal",
+    "discipline": "Social media",
+    "title": "Elemental Performance",
     "year": "2025–26",
     "brio": true,
-    "summary": "A 30-page sales presentation to sell beachfront weddings at Praia do Rosa, Brazil.",
+    "summary": "Black-and-white carousels with vibrant orange and brush lettering for a gym built on coached training.",
     "cover": {
-      "src": "img/covers/rosa-casamento.jpg",
-      "alt": "Pages from the Fazenda do Rosa wedding proposal laid out on a neutral background"
+      "src": "img/covers/elemental-performance.jpg",
+      "alt": "Three Elemental Performance carousel covers in a grid on a neutral background"
     },
     "hero": {
-      "src": "img/rosa-casamento/05.jpg",
-      "ratio": "16/9",
-      "alt": "Proposal page with a photo of an outdoor ceremony, with guests and a sea view"
+      "src": "img/heroes/elemental-performance.jpg",
+      "ratio": "2000/860",
+      "alt": "Four cards side by side in black, white and orange: Want to progress as a whole, The problem is repeating without thinking, young students and Here at Elemental"
     },
-    "lede": "A presentation that makes couples picture their own beachfront wedding before their first visit.",
+    "lede": "A street and sports language to sell the opposite of a generic workout.",
     "intro": [
-      "Wedding sales proposal for Fazenda do Rosa, a beachfront guesthouse at Praia do Rosa, in Imbituba, Santa Catarina, Brazil. The presentation brings together venues, food, experiences, lodging options, services and client testimonials.",
-      "The layout is editorial: full-page photographs, calligraphic headlines and an olive green that echoes the guesthouse's landscape."
+      "Elemental Performance is a gym built on coached training, with few students per coach. The carousels needed to make that difference clear and invite people to an assessment or trial class, speaking to those who train alone and don't see progress."
     ],
     "details": [
       [
@@ -1364,59 +1223,115 @@ window.PROJECTS_EN = [
       ],
       [
         "Client",
-        "Fazenda do Rosa"
+        "Elemental Performance"
       ],
       [
         "Made at",
         "Grupo Brio"
       ],
       [
-        "Deliverable",
-        "Sales presentation, 30 pages"
+        "Sector",
+        "Gym and training"
       ],
       [
-        "Location",
-        "Praia do Rosa, Brazil"
+        "Deliverables",
+        "Instagram carousels"
       ]
     ],
     "blocks": [
       {
-        "type": "deck",
-        "dir": "img/rosa-casamento/",
-        "label": "Wedding proposal",
-        "cap": "The full presentation. Use the arrows or swipe to turn the pages.",
-        "titles": [
-          "Cover",
-          "Proposal introduction",
-          "Couple at the ceremony",
-          "Wedding formats",
-          "Outdoor ceremony",
-          "Maram Wedding details",
-          "Decorated hall",
-          "Maram cuisine",
-          "Exclusive experiences",
-          "Experiences with add-on packages",
-          "Groom's day",
-          "Bride's brunch",
-          "Beachfront luau",
-          "Luau at night",
-          "Lodging formats",
-          "Exclusive-use format",
-          "Restaurant",
-          "Non-exclusive format",
-          "Hot tub with a sea view",
-          "Other accommodations",
-          "Decorated suite",
-          "Beach and Sea Cabins",
-          "Wellness Cabins",
-          "Garden Cabins",
-          "Eco Suites",
-          "Included services",
-          "Bride and guest",
-          "Suggestions",
-          "Party",
-          "Client testimonials"
+        "type": "text",
+        "h": "Visual direction",
+        "p": [
+          "Every photo is treated in grainy black and white, and the brand orange is the only color: it appears in text bands, background blocks, the Elemental symbol and gradients rising from the bottom of the image. Headlines alternate between a wide geometric sans and dripping brush lettering, which sets a rawer, street-style tone.",
+          "Small hand-drawn marks, such as crowns and outlines around people, sit over the photos and reinforce that spontaneous feel. In the carousels about the gym itself, photos of the space and the team come in, with the brand symbol in the background."
         ]
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/elemental-performance/",
+        "files": [
+          "qualquer-1",
+          "qualquer-2",
+          "qualquer-3",
+          "qualquer-4",
+          "qualquer-5"
+        ],
+        "label": "You don't deserve just any workout carousel",
+        "titles": [
+          "You don't deserve just any workout.",
+          "Generic workouts end up ignoring your pace, limits and goals.",
+          "Here at Elemental, every workout is adapted to your body, with individual attention.",
+          "Each coach works with up to 4 students at a time.",
+          "Want to progress as a whole? Your body deserves that care. Book your assessment."
+        ],
+        "cap": "You don't deserve just any workout."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/elemental-performance/",
+        "files": [
+          "funcionando-1",
+          "funcionando-2",
+          "funcionando-3",
+          "funcionando-4",
+          "funcionando-5"
+        ],
+        "label": "Is your training working? carousel",
+        "titles": [
+          "Feel like you train well but don't see results?",
+          "You train hard and put in the effort, but nothing seems to change? It's not just you.",
+          "The problem is repeating without thinking. Training needs method, adaptation and guidance.",
+          "At Elemental, every movement is corrected and every workout is adjusted to your body and goal.",
+          "Want to find out if your training really works? Book your personalized assessment."
+        ],
+        "cap": "How to tell if your training is working."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/elemental-performance/",
+        "files": [
+          "grupo-1",
+          "grupo-2",
+          "grupo-3",
+          "grupo-4",
+          "grupo-5"
+        ],
+        "label": "Coached training carousel",
+        "titles": [
+          "Training with guidance speeds up progress. Did you know that?",
+          "Training alone raises the risk of mistakes and injury.",
+          "At Elemental, with up to 4 students per coach, every movement is corrected, intensity is adjusted and progress is tracked.",
+          "Close guidance speeds up results, prevents injuries and ensures real progress.",
+          "How much time are you losing on workouts nobody really follows? Book a trial class."
+        ],
+        "cap": "Coached training."
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/elemental-performance/",
+        "files": [
+          "criancas-1",
+          "criancas-2",
+          "criancas-3",
+          "criancas-4"
+        ],
+        "label": "A child's place is playing carousel",
+        "titles": [
+          "A child's place is playing… or is it?",
+          "Many people think the gym is no place for kids. But with guidance, training can be one of the greatest allies of healthy growth.",
+          "Here at Elemental, our young students don't just train: they have fun and build habits for life.",
+          "Caring for body and mind starts early. This Children's Day, we celebrate our little athletes."
+        ],
+        "cap": "A child's place is playing… or is it? · Children's Day."
       }
     ]
   },
@@ -2499,6 +2414,91 @@ window.PROJECTS_EN = [
           "If you want to start January at your best, there's still time."
         ],
         "cap": "There's still time · January trips."
+      }
+    ]
+  },
+  {
+    "slug": "rosa-casamento",
+    "type": "grafico",
+    "discipline": "Editorial design",
+    "title": "Fazenda do Rosa: wedding proposal",
+    "year": "2025–26",
+    "brio": true,
+    "summary": "A 30-page sales presentation to sell beachfront weddings at Praia do Rosa, Brazil.",
+    "cover": {
+      "src": "img/covers/rosa-casamento.jpg",
+      "alt": "Pages from the Fazenda do Rosa wedding proposal laid out on a neutral background"
+    },
+    "hero": {
+      "src": "img/rosa-casamento/05.jpg",
+      "ratio": "16/9",
+      "alt": "Proposal page with a photo of an outdoor ceremony, with guests and a sea view"
+    },
+    "lede": "A presentation that makes couples picture their own beachfront wedding before their first visit.",
+    "intro": [
+      "Wedding sales proposal for Fazenda do Rosa, a beachfront guesthouse at Praia do Rosa, in Imbituba, Santa Catarina, Brazil. The presentation brings together venues, food, experiences, lodging options, services and client testimonials.",
+      "The layout is editorial: full-page photographs, calligraphic headlines and an olive green that echoes the guesthouse's landscape."
+    ],
+    "details": [
+      [
+        "Period",
+        "2025 — 2026"
+      ],
+      [
+        "Client",
+        "Fazenda do Rosa"
+      ],
+      [
+        "Made at",
+        "Grupo Brio"
+      ],
+      [
+        "Deliverable",
+        "Sales presentation, 30 pages"
+      ],
+      [
+        "Location",
+        "Praia do Rosa, Brazil"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "deck",
+        "dir": "img/rosa-casamento/",
+        "label": "Wedding proposal",
+        "cap": "The full presentation. Use the arrows or swipe to turn the pages.",
+        "titles": [
+          "Cover",
+          "Proposal introduction",
+          "Couple at the ceremony",
+          "Wedding formats",
+          "Outdoor ceremony",
+          "Maram Wedding details",
+          "Decorated hall",
+          "Maram cuisine",
+          "Exclusive experiences",
+          "Experiences with add-on packages",
+          "Groom's day",
+          "Bride's brunch",
+          "Beachfront luau",
+          "Luau at night",
+          "Lodging formats",
+          "Exclusive-use format",
+          "Restaurant",
+          "Non-exclusive format",
+          "Hot tub with a sea view",
+          "Other accommodations",
+          "Decorated suite",
+          "Beach and Sea Cabins",
+          "Wellness Cabins",
+          "Garden Cabins",
+          "Eco Suites",
+          "Included services",
+          "Bride and guest",
+          "Suggestions",
+          "Party",
+          "Client testimonials"
+        ]
       }
     ]
   },
