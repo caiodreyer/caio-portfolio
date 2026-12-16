@@ -25,5 +25,6 @@ window.PALETTES = {
   "carlos-parra": ["#050608", "#262927", "#585653", "#A7948A", "#DBD6CC"],
   "cristiano-carrosseis": ["#050B2E", "#5A4F49", "#687F91", "#967F70", "#CFD1D3"],
   "maysa-penteado": ["#2A2D30", "#01777B", "#4F6363", "#618B8D", "#BAC7CC"],
-  "alexandra-carrosseis": ["#553929", "#8D684B", "#AD896C", "#CBAE99", "#ECEAE4"]
+  "alexandra-carrosseis": ["#553929", "#8D684B", "#AD896C", "#CBAE99", "#ECEAE4"],
+  "elemental-performance": ["#1F1E22", "#554A4B", "#6C6C6F", "#F2411C", "#C2B6B4"]
 };

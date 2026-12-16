@@ -185,6 +185,7 @@ window.SITE_EN = {
       { name: "Dr. Cristiano Cruz", sector: "Nutrology and orthopedics", kind: "Instagram carousels", year: "2025–26", case: "cristiano-carrosseis" },
       { name: "Dr. Maysa Penteado", sector: "Nutrology", kind: "Instagram carousels", year: "2025", case: "maysa-penteado" },
       { name: "Dr. Alexandra Galhardo", sector: "Weight loss and longevity", kind: "Instagram carousels", year: "2025–26", case: "alexandra-carrosseis" },
+      { name: "Elemental Performance", sector: "Gym and training", kind: "Instagram carousels", year: "2025–26", case: "elemental-performance" },
       { name: "Grupo Brio and BRIO Lab", sector: "The agency's own communication", kind: "Carousels and manifestos", year: "2025–26", case: "grupo-brio-institucional" }
     ]
   }
