@@ -826,7 +826,7 @@ window.PROJECTS_EN = [
     },
     "lede": "Carousels that sell rest by starting with the feeling, and only then the offer.",
     "intro": [
-      "Fazenda do Rosa is a beachfront guesthouse at Praia do Rosa, in Imbituba, Santa Catarina, Brazil, the same one behind the wedding proposal. People who look for it want a real break, and the communication had to sell the experience of being there before talking about price, both in brand positioning and on dates such as Carnival.",
+      "Fazenda do Rosa is a beachfront guesthouse at Praia do Rosa, in Imbituba, Santa Catarina, Brazil, the same one behind the wedding proposal. People who look for it want a real break, and the communication had to sell the experience of being there before talking about price, both in brand positioning and on dates such as Children's Day and Carnival.",
       "The content follows one shared language: full-screen photography of the region, the Fazenda do Rosa signature spaced out at the top like a magazine masthead, and text where font weight highlights the words that tell the story. For Carnival, the brand's calligraphy enters the headline."
     ],
     "details": [
@@ -844,7 +844,7 @@ window.PROJECTS_EN = [
       ],
       [
         "Deliverables",
-        "Instagram carousels"
+        "Instagram carousels and ads"
       ],
       [
         "Formats",
@@ -861,6 +861,32 @@ window.PROJECTS_EN = [
           "href": "#grupo-brio-institucional",
           "label": "See the case as told by the agency"
         }
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/rosa-promo/",
+        "files": [
+          "criancas-1",
+          "criancas-2",
+          "criancas-3",
+          "criancas-4",
+          "criancas-5",
+          "criancas-6",
+          "criancas-7"
+        ],
+        "label": "The gift that never goes out of style carousel",
+        "titles": [
+          "Some gifts last minutes. Others, a lifetime.",
+          "Remember the moment your child found a special shell on the beach?",
+          "We know how it is: daily life rushes by. But what if this Children's Day we could give our full presence?",
+          "At Fazenda do Rosa, life happens beyond the screen.",
+          "Moments become memories. Memories become heritage.",
+          "Years from now, your child won't remember the toy.",
+          "This year, how about choosing to give time?"
+        ],
+        "cap": "The gift that never goes out of style · Children's Day 2025."
       },
       {
         "type": "deck",
@@ -923,6 +949,24 @@ window.PROJECTS_EN = [
           "Few units available for February. Secure your reset at the link."
         ],
         "cap": "Carnival 2026 · Start the year fully recharged."
+      },
+      {
+        "type": "deck",
+        "ratio": "1/1",
+        "multi": true,
+        "dir": "img/rosa-promo/",
+        "files": [
+          "anuncio-1",
+          "anuncio-2",
+          "anuncio-3"
+        ],
+        "label": "Carnival 2026 ads",
+        "titles": [
+          "Book your stay with direct beach access and the energy of Maram.",
+          "After the success of the Magical New Year, only a few cabins are left for Carnival 2026.",
+          "Rosa is the most sought-after destination in February."
+        ],
+        "cap": "Single-image ads · Carnival 2026."
       }
     ],
     "highlight": {

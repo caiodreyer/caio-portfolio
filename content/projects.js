@@ -849,7 +849,7 @@ window.PROJECTS = [
     },
     "lede": "Carrosséis que vendem descanso começando pela sensação, e só depois pela oferta.",
     "intro": [
-      "A Fazenda do Rosa é uma pousada à beira-mar na Praia do Rosa, em Imbituba, SC, a mesma da proposta de casamento. Quem procura a pousada busca uma pausa de verdade, e a comunicação precisava vender a experiência de estar lá antes de falar em preço, seja no posicionamento da marca, seja em datas como o Carnaval.",
+      "A Fazenda do Rosa é uma pousada à beira-mar na Praia do Rosa, em Imbituba, SC, a mesma da proposta de casamento. Quem procura a pousada busca uma pausa de verdade, e a comunicação precisava vender a experiência de estar lá antes de falar em preço, seja no posicionamento da marca, seja em datas como o Dia das Crianças e o Carnaval.",
       "Os conteúdos seguem uma mesma linguagem: fotografia da região em tela cheia, a assinatura Fazenda do Rosa espaçada no topo como o cabeçalho de uma revista e textos em que o peso da fonte destaca as palavras que contam a história. No Carnaval, a caligrafia da marca entra no título."
     ],
     "details": [
@@ -867,7 +867,7 @@ window.PROJECTS = [
       ],
       [
         "Entregas",
-        "Carrosséis para Instagram"
+        "Carrosséis e anúncios para Instagram"
       ],
       [
         "Formatos",
@@ -884,6 +884,32 @@ window.PROJECTS = [
           "href": "#grupo-brio-institucional",
           "label": "Ver o case contado pela agência"
         }
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/rosa-promo/",
+        "files": [
+          "criancas-1",
+          "criancas-2",
+          "criancas-3",
+          "criancas-4",
+          "criancas-5",
+          "criancas-6",
+          "criancas-7"
+        ],
+        "label": "Carrossel O presente que não sai de moda",
+        "titles": [
+          "Alguns presentes duram minutos. Outros, uma vida inteira.",
+          "Lembra daquele momento em que seu filho descobriu uma concha especial na praia?",
+          "Sabemos como é: o dia a dia corre. Mas e se neste Dia das Crianças pudéssemos dar nossa presença inteira?",
+          "Na Fazenda do Rosa, a vida acontece além do digital.",
+          "Momentos viram lembranças. Lembranças viram herança.",
+          "Daqui a alguns anos, seu filho não vai lembrar do brinquedo.",
+          "Este ano, que tal escolher dar tempo?"
+        ],
+        "cap": "O presente que não sai de moda · Dia das Crianças de 2025."
       },
       {
         "type": "deck",
@@ -946,6 +972,24 @@ window.PROJECTS = [
           "Poucas unidades disponíveis para fevereiro. Garanta seu reset no link."
         ],
         "cap": "Carnaval 2026 · Comece o ano com a bateria no 100%."
+      },
+      {
+        "type": "deck",
+        "ratio": "1/1",
+        "multi": true,
+        "dir": "img/rosa-promo/",
+        "files": [
+          "anuncio-1",
+          "anuncio-2",
+          "anuncio-3"
+        ],
+        "label": "Anúncios Carnaval 2026",
+        "titles": [
+          "Garanta sua hospedagem com acesso direto à praia e à vibração do Maram.",
+          "Após o sucesso da Virada Mágica, restam poucas cabanas para o Carnaval 2026.",
+          "O Rosa é o destino mais disputado de fevereiro."
+        ],
+        "cap": "Anúncios avulsos · Carnaval 2026."
       }
     ],
     "highlight": {
