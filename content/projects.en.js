@@ -2133,6 +2133,108 @@ window.PROJECTS_EN = [
     ]
   },
   {
+    "slug": "maysa-penteado",
+    "type": "grafico",
+    "discipline": "Social media",
+    "title": "Dr. Maysa Penteado",
+    "year": "2025",
+    "brio": true,
+    "summary": "Carousels with italic serif headlines and teal panels that talk to women about muscle, hormones and summer.",
+    "cover": {
+      "src": "img/covers/maysa-penteado.jpg",
+      "alt": "Three Dr. Maysa Penteado carousel covers in a grid on a neutral background"
+    },
+    "hero": {
+      "src": "img/heroes/maysa-penteado.jpg",
+      "ratio": "2000/860",
+      "alt": "Four cards side by side: Muscle isn't vanity, Muscle is active tissue, Three pillars to transform your body and There's still time"
+    },
+    "lede": "Muscle as health, not vanity, in a conversation from one woman to another.",
+    "intro": [
+      "Dr. Maysa Penteado is a nutrition physician who speaks to women on Instagram. The carousels take on two topics that come up a lot in their routine: the fear that strength training will make them look “masculine”, and the pressure to lose weight in a hurry before summer."
+    ],
+    "details": [
+      [
+        "Period",
+        "2025"
+      ],
+      [
+        "Client",
+        "Dr. Maysa Penteado"
+      ],
+      [
+        "Made at",
+        "Grupo Brio"
+      ],
+      [
+        "Specialty",
+        "Nutrology"
+      ],
+      [
+        "Deliverables",
+        "Instagram carousels"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "h": "Visual direction",
+        "p": [
+          "Headlines use a high-contrast serif, with the emphasis words in heavy italic, and body text sits in a light sans. Teal is the brand color: it shows up as translucent panels over the photos, as bands behind the headlines and as full-color cards.",
+          "The photos show women of different ages in motion, reinforcing the idea that strength has no age. The summer carousel draws a cycle of arrows around an aerial pool photo, and the doctor appears on the last card of each sequence, making the final invitation."
+        ]
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/maysa-penteado/",
+        "files": [
+          "musculos-1",
+          "musculos-2",
+          "musculos-3",
+          "musculos-4",
+          "musculos-5",
+          "musculos-6",
+          "musculos-7",
+          "musculos-8"
+        ],
+        "label": "Investing in your muscles carousel",
+        "titles": [
+          "Are you investing in your muscles? It's not just about looks. It's about health, energy and the future.",
+          "Every workout and protein-rich meal is like a hormonal savings account. Muscle isn't vanity: it's longevity, an active metabolism and independence.",
+          "You know that 60-year-old woman who climbs stairs with energy? The difference may lie in muscle mass, not age.",
+          "Did you know that after 30 we can lose up to 8% of our muscle per decade?",
+          "Muscle is active tissue: it raises calorie burn, improves insulin sensitivity, supports the bones and regulates your hormones.",
+          "And no, more muscle doesn't make you “bigger”.",
+          "Training without adjusting your hormones doesn't work. Real results come from combining hormonal strategy with the right training.",
+          "Ready to become your strongest, healthiest self? Your strong body is your freedom."
+        ],
+        "cap": "Are you investing in your muscles?"
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/maysa-penteado/",
+        "files": [
+          "verao-1",
+          "verao-2",
+          "verao-3",
+          "verao-4"
+        ],
+        "label": "There's still time carousel",
+        "titles": [
+          "It's not about the bikini. It's about feeling good without having to think about it.",
+          "Every year, the same cycle. And if you've been through it, you're not alone.",
+          "Three pillars to transform your body with health and science: a full assessment, anti-inflammatory nutrition and individualized treatment.",
+          "There's still time to reach summer feeling lighter, with energy and self-esteem. Shall we do it together?"
+        ],
+        "cap": "There's still time · Summer."
+      }
+    ]
+  },
+  {
     "slug": "riki-imunizadora",
     "type": "grafico",
     "discipline": "Social media",

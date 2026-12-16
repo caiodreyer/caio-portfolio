@@ -23,5 +23,6 @@ window.PALETTES = {
   "du99": ["#4CAA5C", "#E48112", "#7E8D92", "#E2D384", "#EBE3C7"],
   "holanda": ["#FD0909", "#D53738", "#FDC928", "#F36E58", "#EAD8A6"],
   "carlos-parra": ["#050608", "#262927", "#585653", "#A7948A", "#DBD6CC"],
-  "cristiano-carrosseis": ["#050B2E", "#5A4F49", "#687F91", "#967F70", "#CFD1D3"]
+  "cristiano-carrosseis": ["#050B2E", "#5A4F49", "#687F91", "#967F70", "#CFD1D3"],
+  "maysa-penteado": ["#2A2D30", "#01777B", "#4F6363", "#618B8D", "#BAC7CC"]
 };

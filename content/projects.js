@@ -2156,6 +2156,108 @@ window.PROJECTS = [
     ]
   },
   {
+    "slug": "maysa-penteado",
+    "type": "grafico",
+    "discipline": "Social media",
+    "title": "Dra. Maysa Penteado",
+    "year": "2025",
+    "brio": true,
+    "summary": "Carrosséis com títulos em serifa itálica e painéis em verde-petróleo que falam de músculo, hormônios e verão para mulheres.",
+    "cover": {
+      "src": "img/covers/maysa-penteado.jpg",
+      "alt": "Três capas de carrossel da Dra. Maysa Penteado em grade sobre fundo neutro"
+    },
+    "hero": {
+      "src": "img/heroes/maysa-penteado.jpg",
+      "ratio": "2000/860",
+      "alt": "Quatro cards lado a lado: Músculo não é vaidade, Músculo é um tecido ativo, Três pilares para transformar seu corpo e Ainda dá tempo"
+    },
+    "lede": "Músculo como saúde, e não vaidade, numa conversa de mulher para mulher.",
+    "intro": [
+      "A Dra. Maysa Penteado é nutróloga e fala com mulheres no Instagram. Os carrosséis tratam de dois temas que aparecem muito na rotina delas: o medo de que o treino de força “masculinize” e a pressão para emagrecer às pressas antes do verão."
+    ],
+    "details": [
+      [
+        "Período",
+        "2025"
+      ],
+      [
+        "Cliente",
+        "Dra. Maysa Penteado"
+      ],
+      [
+        "Feito no",
+        "Grupo Brio"
+      ],
+      [
+        "Especialidade",
+        "Nutrologia"
+      ],
+      [
+        "Entregas",
+        "Carrosséis para Instagram"
+      ]
+    ],
+    "blocks": [
+      {
+        "type": "text",
+        "h": "Direção visual",
+        "p": [
+          "Os títulos usam uma serifa de alto contraste, com as palavras de ênfase em itálico pesado, e o corpo de texto fica em uma sans leve. O verde-petróleo é a cor da marca: aparece em painéis translúcidos sobre as fotos, em faixas atrás dos títulos e em cards de fundo inteiro.",
+          "As fotos mostram mulheres de idades diferentes em movimento, o que reforça a ideia de que força não tem idade. O carrossel de verão desenha um ciclo em setas ao redor de uma foto aérea de piscina, e a médica aparece no último card de cada sequência, fazendo o convite final."
+        ]
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/maysa-penteado/",
+        "files": [
+          "musculos-1",
+          "musculos-2",
+          "musculos-3",
+          "musculos-4",
+          "musculos-5",
+          "musculos-6",
+          "musculos-7",
+          "musculos-8"
+        ],
+        "label": "Carrossel Investindo nos músculos",
+        "titles": [
+          "Você está investindo nos seus músculos? Não é só sobre estética. É sobre saúde, energia e futuro.",
+          "Cada treino e refeição com proteína é como uma poupança hormonal. Músculo não é vaidade: é longevidade, metabolismo ativo e independência.",
+          "Sabe aquela mulher de 60 que sobe escada com disposição? A diferença pode estar na massa muscular, e não na idade.",
+          "Você sabia que depois dos 30 anos podemos perder até 8% de músculo por década?",
+          "Músculo é um tecido ativo: aumenta o gasto calórico, melhora a sensibilidade à insulina, sustenta os ossos e regula seus hormônios.",
+          "E não, ter mais músculo não te deixa “maior”.",
+          "Não adianta treinar sem ajustar os hormônios. Resultados reais vêm da sinergia entre estratégia hormonal e treino certo.",
+          "Pronta para ser sua versão mais forte e saudável? Seu corpo forte é sua liberdade."
+        ],
+        "cap": "Você está investindo nos seus músculos?"
+      },
+      {
+        "type": "deck",
+        "ratio": "4/5",
+        "multi": true,
+        "dir": "img/maysa-penteado/",
+        "files": [
+          "verao-1",
+          "verao-2",
+          "verao-3",
+          "verao-4"
+        ],
+        "label": "Carrossel Ainda dá tempo",
+        "titles": [
+          "Não é sobre o biquíni. É sobre se sentir bem sem precisar pensar nele.",
+          "Todo ano, o mesmo ciclo. E se você já passou por isso, você não está sozinha.",
+          "Três pilares para transformar seu corpo com saúde e ciência: avaliação completa, nutrição desinflamatória e tratamento individualizado.",
+          "Ainda dá tempo de chegar ao verão mais leve, com energia e autoestima. Vamos juntas?"
+        ],
+        "cap": "Ainda dá tempo · Verão."
+      }
+    ]
+  },
+  {
     "slug": "riki-imunizadora",
     "type": "grafico",
     "discipline": "Social media",

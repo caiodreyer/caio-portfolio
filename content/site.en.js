@@ -183,6 +183,7 @@ window.SITE_EN = {
       { name: "Núcleo GA", sector: "Preventive medicine and metabolic health", kind: "Instagram carousels", year: "2025–26", case: "nucleo-ga" },
       { name: "Dr. Carlos Parra", sector: "Integrative and orthomolecular medicine", kind: "Instagram carousels", year: "2025–26", case: "carlos-parra" },
       { name: "Dr. Cristiano Cruz", sector: "Nutrology and orthopedics", kind: "Instagram carousels", year: "2025–26", case: "cristiano-carrosseis" },
+      { name: "Dr. Maysa Penteado", sector: "Nutrology", kind: "Instagram carousels", year: "2025", case: "maysa-penteado" },
       { name: "Grupo Brio and BRIO Lab", sector: "The agency's own communication", kind: "Carousels and manifestos", year: "2025–26", case: "grupo-brio-institucional" }
     ]
   }
