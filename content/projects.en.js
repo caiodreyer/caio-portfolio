@@ -2377,7 +2377,7 @@ window.PROJECTS_EN = [
     "hero": {
       "src": "img/heroes/elemental-performance.jpg",
       "ratio": "2000/860",
-      "alt": "Four cards side by side in black, white and orange: Generic workouts, The problem is repeating without thinking, young students and Here at Elemental"
+      "alt": "Four cards side by side in black, white and orange: Want to progress as a whole, The problem is repeating without thinking, young students and Here at Elemental"
     },
     "lede": "A street and sports language to sell the opposite of a generic workout.",
     "intro": [

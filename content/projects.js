@@ -2400,7 +2400,7 @@ window.PROJECTS = [
     "hero": {
       "src": "img/heroes/elemental-performance.jpg",
       "ratio": "2000/860",
-      "alt": "Quatro cards lado a lado em preto, branco e laranja: Treinos genéricos, O problema não é repetir sem pensar, alunos mirins e Aqui na Elemental"
+      "alt": "Quatro cards lado a lado em preto, branco e laranja: Quer evoluir de forma integral, O problema não é repetir sem pensar, alunos mirins e Aqui na Elemental"
     },
     "lede": "Uma linguagem de rua e de esporte para vender o oposto do treino genérico.",
     "intro": [
